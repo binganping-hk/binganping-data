@@ -1,0 +1,36 @@
+name: 每日價格更新
+
+on:
+  schedule:
+    # UTC 04:30 = 香港時間 12:30（消委會中午更新之後）
+    - cron: "30 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-etl
+  cancel-in-progress: false
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 下載消委會開放數據並聚合
+        run: python3 tools/etl.py
+      - name: 有更新先 commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "冇新數據，唔 commit"
+          else
+            git commit -m "data: 每日價格更新 $(TZ=Asia/Hong_Kong date +%F)"
+            git push
+          fi
