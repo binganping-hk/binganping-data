@@ -3,5 +3,10 @@
     "observed_date": "2026-12-16",
     "file": "2026-12-16.csv",
     "sha256": "17f362fd014d058806d48082eeb756992ff73f1cea109630dc14ae5e6dc80a1c"
+  },
+  {
+    "observed_date": "2026-12-17",
+    "file": "2026-12-17.csv",
+    "sha256": "49a51a647aaf0994ea7d2943efcc65f4bfa331fd6494dec0f6e162646527d3d1"
   }
 ]
