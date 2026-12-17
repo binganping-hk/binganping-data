@@ -1,7 +1,11 @@
 name: 每日價格更新
 on:
   schedule:
-    - cron: "30 4 * * *"
+  # UTC 04:30 = 香港時間 12:30（消委會中午更新之後）
+  - cron: "30 4 * * *"
+  # 備用：香港時間 14:30、16:30
+  - cron: "30 6 * * *"
+  - cron: "30 8 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
