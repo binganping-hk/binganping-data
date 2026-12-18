@@ -8,5 +8,10 @@
     "observed_date": "2026-12-17",
     "file": "2026-12-17.csv",
     "sha256": "49a51a647aaf0994ea7d2943efcc65f4bfa331fd6494dec0f6e162646527d3d1"
+  },
+  {
+    "observed_date": "2026-12-18",
+    "file": "2026-12-18.csv",
+    "sha256": "e112d38d57b011d6cf89523adc351ac8ff4b97bccf9b93d05e9da923c117ff01"
   }
 ]
