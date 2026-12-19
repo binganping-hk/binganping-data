@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2026-12-18",
-  "generated_at_hkt": "2026-12-18T17:11:10+08:00",
+  "observed_date": "2026-12-19",
+  "generated_at_hkt": "2026-12-19T13:08:16+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2026-12-18.csv",
-  "sha256": "e112d38d57b011d6cf89523adc351ac8ff4b97bccf9b93d05e9da923c117ff01",
-  "rows": 7860,
-  "products": 2766,
-  "comparable_products": 2036,
-  "promo_rows": 2546,
+  "source_file": "2026-12-19.csv",
+  "sha256": "b67e9de8999e218d0ca47035533775e44cce9e1126e98617e60d20dc57e634e1",
+  "rows": 7858,
+  "products": 2765,
+  "comparable_products": 2035,
+  "promo_rows": 2533,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "categories": [
     {
@@ -2571,11 +2571,11 @@
       "title": "洗頭水",
       "group": "個人護理",
       "path": "/category/shampoo/",
-      "rows": 137,
+      "rows": 138,
       "products": 37,
       "comparable": 28,
       "median_spread_pct": 27.0,
-      "promos": 20,
+      "promos": 21,
       "store_stats": [
         {
           "code": "LUNGFUNG",
@@ -2591,19 +2591,6 @@
           "price_index": 83.4597875569044
         },
         {
-          "code": "AEON",
-          "name": "AEON",
-          "rows": 6,
-          "products": 6,
-          "promos": 0,
-          "promo_share": 0.0,
-          "contests": 4,
-          "wins": 2,
-          "ties": 1,
-          "win_share": 0.625,
-          "price_index": 90.0
-        },
-        {
           "code": "PARKNSHOP",
           "name": "百佳",
           "rows": 27,
@@ -2612,8 +2599,8 @@
           "promo_share": 0.18518518518518517,
           "contests": 26,
           "wins": 0,
-          "ties": 7,
-          "win_share": 0.1346153846153846,
+          "ties": 6,
+          "win_share": 0.11538461538461539,
           "price_index": 100.0
         },
         {
@@ -2625,21 +2612,21 @@
           "promo_share": 0.18181818181818182,
           "contests": 22,
           "wins": 0,
-          "ties": 7,
-          "win_share": 0.1590909090909091,
+          "ties": 6,
+          "win_share": 0.13636363636363635,
           "price_index": 100.0
         },
         {
           "code": "WATSONS",
           "name": "屈臣氏",
-          "rows": 22,
-          "products": 22,
+          "rows": 23,
+          "products": 23,
           "promos": 5,
-          "promo_share": 0.22727272727272727,
-          "contests": 22,
-          "wins": 2,
+          "promo_share": 0.21739130434782608,
+          "contests": 23,
+          "wins": 4,
           "ties": 6,
-          "win_share": 0.22727272727272727,
+          "win_share": 0.30434782608695654,
           "price_index": 100.0
         },
         {
@@ -2647,8 +2634,8 @@
           "name": "萬寧",
           "rows": 17,
           "products": 17,
-          "promos": 1,
-          "promo_share": 0.058823529411764705,
+          "promos": 3,
+          "promo_share": 0.17647058823529413,
           "contests": 16,
           "wins": 0,
           "ties": 6,
@@ -2660,13 +2647,26 @@
           "name": "莎莎",
           "rows": 1,
           "products": 1,
-          "promos": 1,
-          "promo_share": 1.0,
+          "promos": 0,
+          "promo_share": 0.0,
           "contests": 1,
           "wins": 0,
           "ties": 0,
           "win_share": 0.0,
           "price_index": 100.0
+        },
+        {
+          "code": "AEON",
+          "name": "AEON",
+          "rows": 6,
+          "products": 6,
+          "promos": 0,
+          "promo_share": 0.0,
+          "contests": 4,
+          "wins": 1,
+          "ties": 1,
+          "win_share": 0.375,
+          "price_index": 100.05005005005003
         },
         {
           "code": "JASONS",
@@ -2761,19 +2761,19 @@
       },
       "items": [
         {
-          "id": "P000000203",
-          "brand": "棕欖美之選",
-          "name": "去頭屑洗髮露 - 均衡水潤 - 中性髮質適用 620毫升",
+          "id": "P000003512",
+          "brand": "TRESemme",
+          "name": "維他命E深層滋潤洗髲露 900毫升",
           "category_slug": "shampoo",
           "category_title": "洗頭水",
           "stores_count": 2,
           "top3": [
             {
               "rank": 1,
-              "store_code": "LUNGFUNG",
-              "store": "龍豐",
-              "price": 29.0,
-              "unit_price": 4.68,
+              "store_code": "WATSONS",
+              "store": "屈臣氏",
+              "price": 20.0,
+              "unit_price": 2.22,
               "unit_label": "每100毫升",
               "unit_pending": false,
               "diff_pct_vs_cheapest": 0.0,
@@ -2784,13 +2784,13 @@
             },
             {
               "rank": 2,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 37.9,
-              "unit_price": 6.11,
+              "store_code": "AEON",
+              "store": "AEON",
+              "price": 46.0,
+              "unit_price": 5.11,
               "unit_label": "每100毫升",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 30.7,
+              "diff_pct_vs_cheapest": 130.0,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
@@ -2799,8 +2799,8 @@
           ],
           "tied_cutoff_stores": [],
           "all_store_prices": {
-            "LUNGFUNG": 29.0,
-            "PARKNSHOP": 37.9
+            "WATSONS": 20.0,
+            "AEON": 46.0
           }
         },
         {
@@ -3967,10 +3967,10 @@
       "title": "個人護理",
       "group": "個人護理",
       "path": "/category/personal-care/",
-      "rows": 1622,
+      "rows": 1623,
       "products": 412,
       "comparable": 349,
-      "median_spread_pct": 20.0,
+      "median_spread_pct": 20.4,
       "promos": 250,
       "store_stats": [
         {
@@ -3981,9 +3981,9 @@
           "promos": 0,
           "promo_share": 0.0,
           "contests": 150,
-          "wins": 122,
-          "ties": 5,
-          "win_share": 0.83,
+          "wins": 120,
+          "ties": 4,
+          "win_share": 0.8133333333333334,
           "price_index": 83.95465128585036
         },
         {
@@ -3995,8 +3995,8 @@
           "promo_share": 0.16911764705882354,
           "contests": 262,
           "wins": 12,
-          "ties": 79,
-          "win_share": 0.1965648854961832,
+          "ties": 77,
+          "win_share": 0.19274809160305342,
           "price_index": 100.0
         },
         {
@@ -4008,8 +4008,8 @@
           "promo_share": 0.20491803278688525,
           "contests": 242,
           "wins": 18,
-          "ties": 55,
-          "win_share": 0.18801652892561985,
+          "ties": 54,
+          "win_share": 0.1859504132231405,
           "price_index": 100.0
         },
         {
@@ -4017,25 +4017,25 @@
           "name": "AEON",
           "rows": 101,
           "products": 101,
-          "promos": 17,
-          "promo_share": 0.16831683168316833,
+          "promos": 15,
+          "promo_share": 0.1485148514851485,
           "contests": 90,
-          "wins": 19,
-          "ties": 27,
-          "win_share": 0.3611111111111111,
+          "wins": 18,
+          "ties": 28,
+          "win_share": 0.35555555555555557,
           "price_index": 100.0
         },
         {
           "code": "WATSONS",
           "name": "屈臣氏",
-          "rows": 296,
-          "products": 296,
+          "rows": 297,
+          "products": 297,
           "promos": 57,
-          "promo_share": 0.19256756756756757,
-          "contests": 286,
-          "wins": 19,
+          "promo_share": 0.1919191919191919,
+          "contests": 287,
+          "wins": 22,
           "ties": 97,
-          "win_share": 0.23601398601398602,
+          "win_share": 0.2456445993031359,
           "price_index": 100.0
         },
         {
@@ -4043,12 +4043,12 @@
           "name": "萬寧",
           "rows": 249,
           "products": 249,
-          "promos": 37,
-          "promo_share": 0.14859437751004015,
+          "promos": 40,
+          "promo_share": 0.1606425702811245,
           "contests": 237,
-          "wins": 8,
-          "ties": 84,
-          "win_share": 0.2109704641350211,
+          "wins": 9,
+          "ties": 85,
+          "win_share": 0.21729957805907174,
           "price_index": 100.0
         },
         {
@@ -4056,8 +4056,8 @@
           "name": "莎莎",
           "rows": 79,
           "products": 79,
-          "promos": 3,
-          "promo_share": 0.0379746835443038,
+          "promos": 2,
+          "promo_share": 0.02531645569620253,
           "contests": 76,
           "wins": 20,
           "ties": 12,
@@ -4075,7 +4075,7 @@
           "wins": 0,
           "ties": 24,
           "win_share": 0.06217616580310881,
-          "price_index": 100.25706940874038
+          "price_index": 100.26385224274408
         },
         {
           "code": "DCHFOOD",
@@ -4086,8 +4086,8 @@
           "promo_share": 0.0,
           "contests": 23,
           "wins": 1,
-          "ties": 3,
-          "win_share": 0.10869565217391304,
+          "ties": 2,
+          "win_share": 0.08695652173913043,
           "price_index": 104.5
         }
       ],
@@ -4335,69 +4335,6 @@
           }
         },
         {
-          "id": "P000002909",
-          "brand": "艾惟諾",
-          "name": "天然燕麥高效舒緩保濕乳 354毫升",
-          "category_slug": "personal-care",
-          "category_title": "個人護理",
-          "stores_count": 8,
-          "top3": [
-            {
-              "rank": 1,
-              "store_code": "SASA",
-              "store": "莎莎",
-              "price": 121.8,
-              "unit_price": 34.41,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            },
-            {
-              "rank": 2,
-              "store_code": "AEON",
-              "store": "AEON",
-              "price": 130.5,
-              "unit_price": 36.86,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 7.1,
-              "is_cheapest": false,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            },
-            {
-              "rank": 3,
-              "store_code": "LUNGFUNG",
-              "store": "龍豐",
-              "price": 136.0,
-              "unit_price": 38.42,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 11.7,
-              "is_cheapest": false,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            }
-          ],
-          "tied_cutoff_stores": [],
-          "all_store_prices": {
-            "SASA": 121.8,
-            "AEON": 130.5,
-            "LUNGFUNG": 136.0,
-            "WELLCOME": 159.0,
-            "JASONS": 164.0,
-            "PARKNSHOP": 174.0,
-            "WATSONS": 174.0,
-            "MANNINGS": 174.0
-          }
-        },
-        {
           "id": "P000001575",
           "brand": "曼秀雷敦",
           "name": "薄荷潤唇膏 (藥用 SPF15) 3.5克",
@@ -4463,6 +4400,69 @@
             "MANNINGS": 26.0,
             "SASA": 26.0,
             "JASONS": 28.0
+          }
+        },
+        {
+          "id": "P000002909",
+          "brand": "艾惟諾",
+          "name": "天然燕麥高效舒緩保濕乳 354毫升",
+          "category_slug": "personal-care",
+          "category_title": "個人護理",
+          "stores_count": 8,
+          "top3": [
+            {
+              "rank": 1,
+              "store_code": "AEON",
+              "store": "AEON",
+              "price": 130.5,
+              "unit_price": 36.86,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 1,
+              "store_code": "SASA",
+              "store": "莎莎",
+              "price": 130.5,
+              "unit_price": 36.86,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 3,
+              "store_code": "LUNGFUNG",
+              "store": "龍豐",
+              "price": 136.0,
+              "unit_price": 38.42,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 4.2,
+              "is_cheapest": false,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            }
+          ],
+          "tied_cutoff_stores": [],
+          "all_store_prices": {
+            "AEON": 130.5,
+            "SASA": 130.5,
+            "LUNGFUNG": 136.0,
+            "WELLCOME": 159.0,
+            "JASONS": 164.0,
+            "PARKNSHOP": 174.0,
+            "WATSONS": 174.0,
+            "MANNINGS": 174.0
           }
         },
         {
@@ -4952,7 +4952,7 @@
           "wins": 3,
           "ties": 0,
           "win_share": 0.5,
-          "price_index": 98.70321307046936
+          "price_index": 99.24715797211793
         },
         {
           "code": "PARKNSHOP",
@@ -5252,8 +5252,8 @@
             },
             {
               "rank": 2,
-              "store_code": "JASONS",
-              "store": "Market Place",
+              "store_code": "PARKNSHOP",
+              "store": "百佳",
               "price": 92.9,
               "unit_price": 1.16,
               "unit_label": "每100克",
@@ -5265,14 +5265,14 @@
               "effective_pending": false
             },
             {
-              "rank": 3,
-              "store_code": "AEON",
-              "store": "AEON",
-              "price": 94.9,
-              "unit_price": 1.19,
+              "rank": 2,
+              "store_code": "JASONS",
+              "store": "Market Place",
+              "price": 92.9,
+              "unit_price": 1.16,
               "unit_label": "每100克",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 2.3,
+              "diff_pct_vs_cheapest": 0.1,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
@@ -5282,9 +5282,9 @@
           "tied_cutoff_stores": [],
           "all_store_prices": {
             "WELLCOME": 92.8,
+            "PARKNSHOP": 92.9,
             "JASONS": 92.9,
-            "AEON": 94.9,
-            "PARKNSHOP": 96.9
+            "AEON": 94.9
           }
         },
         {
@@ -8300,10 +8300,10 @@
       "title": "啤酒",
       "group": "食品飲品",
       "path": "/category/beer/",
-      "rows": 121,
+      "rows": 120,
       "products": 42,
       "comparable": 38,
-      "median_spread_pct": 10.1,
+      "median_spread_pct": 9.0,
       "promos": 32,
       "store_stats": [
         {
@@ -8322,15 +8322,15 @@
         {
           "code": "PARKNSHOP",
           "name": "百佳",
-          "rows": 35,
-          "products": 35,
+          "rows": 34,
+          "products": 34,
           "promos": 3,
-          "promo_share": 0.08571428571428572,
-          "contests": 35,
-          "wins": 24,
+          "promo_share": 0.08823529411764706,
+          "contests": 34,
+          "wins": 23,
           "ties": 2,
-          "win_share": 0.7142857142857143,
-          "price_index": 96.7741935483871
+          "win_share": 0.7058823529411765,
+          "price_index": 97.58709677419355
         },
         {
           "code": "WELLCOME",
@@ -8340,9 +8340,9 @@
           "promos": 15,
           "promo_share": 0.38461538461538464,
           "contests": 37,
-          "wins": 0,
+          "wins": 1,
           "ties": 9,
-          "win_share": 0.12162162162162163,
+          "win_share": 0.14864864864864866,
           "price_index": 100.0
         },
         {
@@ -8356,7 +8356,7 @@
           "wins": 0,
           "ties": 7,
           "win_share": 0.10294117647058823,
-          "price_index": 103.08349146110056
+          "price_index": 102.35680893283556
         }
       ],
       "representative": {
@@ -10021,7 +10021,7 @@
       "products": 299,
       "comparable": 207,
       "median_spread_pct": 12.7,
-      "promos": 352,
+      "promos": 350,
       "store_stats": [
         {
           "code": "SASA",
@@ -10041,8 +10041,8 @@
           "name": "AEON",
           "rows": 65,
           "products": 65,
-          "promos": 8,
-          "promo_share": 0.12307692307692308,
+          "promos": 6,
+          "promo_share": 0.09230769230769231,
           "contests": 61,
           "wins": 35,
           "ties": 9,
@@ -10061,19 +10061,6 @@
           "ties": 1,
           "win_share": 0.4230769230769231,
           "price_index": 92.23300970873785
-        },
-        {
-          "code": "MANNINGS",
-          "name": "萬寧",
-          "rows": 11,
-          "products": 11,
-          "promos": 3,
-          "promo_share": 0.2727272727272727,
-          "contests": 11,
-          "wins": 5,
-          "ties": 4,
-          "win_share": 0.6363636363636364,
-          "price_index": 94.22222222222221
         },
         {
           "code": "LUNGFUNG",
@@ -10122,9 +10109,22 @@
           "promos": 0,
           "promo_share": 0.0,
           "contests": 15,
-          "wins": 2,
+          "wins": 3,
           "ties": 5,
-          "win_share": 0.3,
+          "win_share": 0.36666666666666664,
+          "price_index": 100.0
+        },
+        {
+          "code": "MANNINGS",
+          "name": "萬寧",
+          "rows": 11,
+          "products": 11,
+          "promos": 3,
+          "promo_share": 0.2727272727272727,
+          "contests": 11,
+          "wins": 4,
+          "ties": 4,
+          "win_share": 0.5454545454545454,
           "price_index": 100.0
         },
         {
@@ -10151,10 +10151,10 @@
         "top3": [
           {
             "rank": 1,
-            "store_code": "MANNINGS",
-            "store": "萬寧",
-            "price": 109.0,
-            "unit_price": 29.07,
+            "store_code": "WATSONS",
+            "store": "屈臣氏",
+            "price": 115.5,
+            "unit_price": 30.8,
             "unit_label": "每100克",
             "unit_pending": false,
             "diff_pct_vs_cheapest": 0.0,
@@ -10165,27 +10165,27 @@
           },
           {
             "rank": 2,
-            "store_code": "WATSONS",
-            "store": "屈臣氏",
-            "price": 115.5,
-            "unit_price": 30.8,
-            "unit_label": "每100克",
-            "unit_pending": false,
-            "diff_pct_vs_cheapest": 6.0,
-            "is_cheapest": false,
-            "promo": null,
-            "effective_price": null,
-            "effective_pending": false
-          },
-          {
-            "rank": 3,
             "store_code": "PARKNSHOP",
             "store": "百佳",
             "price": 122.5,
             "unit_price": 32.67,
             "unit_label": "每100克",
             "unit_pending": false,
-            "diff_pct_vs_cheapest": 12.4,
+            "diff_pct_vs_cheapest": 6.1,
+            "is_cheapest": false,
+            "promo": null,
+            "effective_price": null,
+            "effective_pending": false
+          },
+          {
+            "rank": 2,
+            "store_code": "WELLCOME",
+            "store": "惠康",
+            "price": 122.5,
+            "unit_price": 32.67,
+            "unit_label": "每100克",
+            "unit_pending": false,
+            "diff_pct_vs_cheapest": 6.1,
             "is_cheapest": false,
             "promo": null,
             "effective_price": null,
@@ -10193,17 +10193,17 @@
           }
         ],
         "tied_cutoff_stores": [
-          "惠康",
           "Market Place",
-          "AEON"
+          "AEON",
+          "萬寧"
         ],
         "all_store_prices": {
-          "MANNINGS": 109.0,
           "WATSONS": 115.5,
           "PARKNSHOP": 122.5,
           "WELLCOME": 122.5,
           "JASONS": 122.5,
           "AEON": 122.5,
+          "MANNINGS": 122.5,
           "LUNGFUNG": 138.0
         }
       },
@@ -10261,10 +10261,10 @@
           "top3": [
             {
               "rank": 1,
-              "store_code": "MANNINGS",
-              "store": "萬寧",
-              "price": 109.0,
-              "unit_price": 29.07,
+              "store_code": "WATSONS",
+              "store": "屈臣氏",
+              "price": 115.5,
+              "unit_price": 30.8,
               "unit_label": "每100克",
               "unit_pending": false,
               "diff_pct_vs_cheapest": 0.0,
@@ -10275,27 +10275,27 @@
             },
             {
               "rank": 2,
-              "store_code": "WATSONS",
-              "store": "屈臣氏",
-              "price": 115.5,
-              "unit_price": 30.8,
-              "unit_label": "每100克",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 6.0,
-              "is_cheapest": false,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            },
-            {
-              "rank": 3,
               "store_code": "PARKNSHOP",
               "store": "百佳",
               "price": 122.5,
               "unit_price": 32.67,
               "unit_label": "每100克",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 12.4,
+              "diff_pct_vs_cheapest": 6.1,
+              "is_cheapest": false,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 2,
+              "store_code": "WELLCOME",
+              "store": "惠康",
+              "price": 122.5,
+              "unit_price": 32.67,
+              "unit_label": "每100克",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 6.1,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
@@ -10303,17 +10303,17 @@
             }
           ],
           "tied_cutoff_stores": [
-            "惠康",
             "Market Place",
-            "AEON"
+            "AEON",
+            "萬寧"
           ],
           "all_store_prices": {
-            "MANNINGS": 109.0,
             "WATSONS": 115.5,
             "PARKNSHOP": 122.5,
             "WELLCOME": 122.5,
             "JASONS": 122.5,
             "AEON": 122.5,
+            "MANNINGS": 122.5,
             "LUNGFUNG": 138.0
           }
         },
@@ -10945,7 +10945,7 @@
       "products": 73,
       "comparable": 62,
       "median_spread_pct": 4.9,
-      "promos": 45,
+      "promos": 44,
       "store_stats": [
         {
           "code": "LUNGFUNG",
@@ -10965,8 +10965,8 @@
           "name": "百佳",
           "rows": 63,
           "products": 63,
-          "promos": 15,
-          "promo_share": 0.23809523809523808,
+          "promos": 14,
+          "promo_share": 0.2222222222222222,
           "contests": 53,
           "wins": 10,
           "ties": 23,
@@ -10982,8 +10982,8 @@
           "promo_share": 0.20634920634920634,
           "contests": 62,
           "wins": 9,
-          "ties": 28,
-          "win_share": 0.3709677419354839,
+          "ties": 29,
+          "win_share": 0.3790322580645161,
           "price_index": 100.0
         },
         {
@@ -11007,9 +11007,9 @@
           "promos": 2,
           "promo_share": 0.11764705882352941,
           "contests": 17,
-          "wins": 3,
-          "ties": 7,
-          "win_share": 0.38235294117647056,
+          "wins": 2,
+          "ties": 8,
+          "win_share": 0.35294117647058826,
           "price_index": 100.0
         },
         {
@@ -11021,9 +11021,9 @@
           "promo_share": 0.24074074074074073,
           "contests": 54,
           "wins": 0,
-          "ties": 16,
-          "win_share": 0.14814814814814814,
-          "price_index": 102.50156347717324
+          "ties": 17,
+          "win_share": 0.1574074074074074,
+          "price_index": 101.39252257574478
         }
       ],
       "representative": {
@@ -11573,65 +11573,6 @@
           }
         },
         {
-          "id": "P000001711",
-          "brand": "滴露",
-          "name": "殺菌消毒噴霧 (清新香味) 450毫升",
-          "category_slug": "cleaning",
-          "category_title": "清潔用品",
-          "stores_count": 4,
-          "top3": [
-            {
-              "rank": 1,
-              "store_code": "WATSONS",
-              "store": "屈臣氏",
-              "price": 58.9,
-              "unit_price": 13.09,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": "買2件只需$99",
-              "effective_price": 49.5,
-              "effective_pending": false
-            },
-            {
-              "rank": 2,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 64.9,
-              "unit_price": 14.42,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 10.2,
-              "is_cheapest": false,
-              "promo": "買3件慳$18.80",
-              "effective_price": 58.63,
-              "effective_pending": false
-            },
-            {
-              "rank": 2,
-              "store_code": "WELLCOME",
-              "store": "惠康",
-              "price": 64.9,
-              "unit_price": 14.42,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 10.2,
-              "is_cheapest": false,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            }
-          ],
-          "tied_cutoff_stores": [],
-          "all_store_prices": {
-            "WATSONS": 58.9,
-            "PARKNSHOP": 64.9,
-            "WELLCOME": 64.9,
-            "JASONS": 68.0
-          }
-        },
-        {
           "id": "P000001200",
           "brand": "碧麗珠",
           "name": "家具護理噴蠟 - 清新檸檬 330毫升",
@@ -11747,6 +11688,65 @@
             "WATSONS": 8.9,
             "WELLCOME": 9.0,
             "JASONS": 10.0
+          }
+        },
+        {
+          "id": "P000001711",
+          "brand": "滴露",
+          "name": "殺菌消毒噴霧 (清新香味) 450毫升",
+          "category_slug": "cleaning",
+          "category_title": "清潔用品",
+          "stores_count": 4,
+          "top3": [
+            {
+              "rank": 1,
+              "store_code": "WELLCOME",
+              "store": "惠康",
+              "price": 58.9,
+              "unit_price": 13.09,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 1,
+              "store_code": "JASONS",
+              "store": "Market Place",
+              "price": 58.9,
+              "unit_price": 13.09,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 1,
+              "store_code": "WATSONS",
+              "store": "屈臣氏",
+              "price": 58.9,
+              "unit_price": 13.09,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": "買2件只需$99",
+              "effective_price": 49.5,
+              "effective_pending": false
+            }
+          ],
+          "tied_cutoff_stores": [],
+          "all_store_prices": {
+            "WELLCOME": 58.9,
+            "JASONS": 58.9,
+            "WATSONS": 58.9,
+            "PARKNSHOP": 64.9
           }
         },
         {
@@ -13015,6 +13015,65 @@
           }
         },
         {
+          "id": "P000003564",
+          "brand": "明治",
+          "name": "新鮮牛奶飲品 236毫升",
+          "category_slug": "milk",
+          "category_title": "牛奶",
+          "stores_count": 4,
+          "top3": [
+            {
+              "rank": 1,
+              "store_code": "PARKNSHOP",
+              "store": "百佳",
+              "price": 8.0,
+              "unit_price": 3.39,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": "買2件慳$2.50",
+              "effective_price": 6.75,
+              "effective_pending": false
+            },
+            {
+              "rank": 2,
+              "store_code": "WELLCOME",
+              "store": "惠康",
+              "price": 10.5,
+              "unit_price": 4.45,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 31.2,
+              "is_cheapest": false,
+              "promo": "買2件$15.50",
+              "effective_price": 7.75,
+              "effective_pending": false
+            },
+            {
+              "rank": 3,
+              "store_code": "JASONS",
+              "store": "Market Place",
+              "price": 11.0,
+              "unit_price": 4.66,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 37.5,
+              "is_cheapest": false,
+              "promo": "買2件$15.50",
+              "effective_price": 7.75,
+              "effective_pending": false
+            }
+          ],
+          "tied_cutoff_stores": [],
+          "all_store_prices": {
+            "PARKNSHOP": 8.0,
+            "WELLCOME": 10.5,
+            "JASONS": 11.0,
+            "AEON": 11.9
+          }
+        },
+        {
           "id": "P000000946",
           "brand": "保利",
           "name": "高鈣低脂牛奶飲品 1公升 x 3",
@@ -13189,65 +13248,6 @@
             "PARKNSHOP": 9.5,
             "WELLCOME": 9.5,
             "JASONS": 9.8
-          }
-        },
-        {
-          "id": "P000005264",
-          "brand": "十字牌 十字奶",
-          "name": "芒果木瓜低脂牛奶飲品 236毫升",
-          "category_slug": "milk",
-          "category_title": "牛奶",
-          "stores_count": 4,
-          "top3": [
-            {
-              "rank": 1,
-              "store_code": "AEON",
-              "store": "AEON",
-              "price": 6.5,
-              "unit_price": 2.75,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": "買2件$11.90",
-              "effective_price": 5.95,
-              "effective_pending": false
-            },
-            {
-              "rank": 2,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 7.5,
-              "unit_price": 3.18,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 15.4,
-              "is_cheapest": false,
-              "promo": "買3件慳$7.50",
-              "effective_price": 5.0,
-              "effective_pending": false
-            },
-            {
-              "rank": 3,
-              "store_code": "WELLCOME",
-              "store": "惠康",
-              "price": 8.5,
-              "unit_price": 3.6,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 30.8,
-              "is_cheapest": false,
-              "promo": "買3件$15.00",
-              "effective_price": 5.0,
-              "effective_pending": false
-            }
-          ],
-          "tied_cutoff_stores": [],
-          "all_store_prices": {
-            "AEON": 6.5,
-            "PARKNSHOP": 7.5,
-            "WELLCOME": 8.5,
-            "JASONS": 9.0
           }
         }
       ]
@@ -16908,19 +16908,19 @@
       }
     },
     {
-      "id": "P000000203",
-      "brand": "棕欖美之選",
-      "name": "去頭屑洗髮露 - 均衡水潤 - 中性髮質適用 620毫升",
+      "id": "P000003512",
+      "brand": "TRESemme",
+      "name": "維他命E深層滋潤洗髲露 900毫升",
       "category_slug": "shampoo",
       "category_title": "洗頭水",
       "stores_count": 2,
       "top3": [
         {
           "rank": 1,
-          "store_code": "LUNGFUNG",
-          "store": "龍豐",
-          "price": 29.0,
-          "unit_price": 4.68,
+          "store_code": "WATSONS",
+          "store": "屈臣氏",
+          "price": 20.0,
+          "unit_price": 2.22,
           "unit_label": "每100毫升",
           "unit_pending": false,
           "diff_pct_vs_cheapest": 0.0,
@@ -16931,13 +16931,13 @@
         },
         {
           "rank": 2,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 37.9,
-          "unit_price": 6.11,
+          "store_code": "AEON",
+          "store": "AEON",
+          "price": 46.0,
+          "unit_price": 5.11,
           "unit_label": "每100毫升",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 30.7,
+          "diff_pct_vs_cheapest": 130.0,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
@@ -16946,8 +16946,8 @@
       ],
       "tied_cutoff_stores": [],
       "all_store_prices": {
-        "LUNGFUNG": 29.0,
-        "PARKNSHOP": 37.9
+        "WATSONS": 20.0,
+        "AEON": 46.0
       }
     },
     {
@@ -18114,69 +18114,6 @@
       }
     },
     {
-      "id": "P000002909",
-      "brand": "艾惟諾",
-      "name": "天然燕麥高效舒緩保濕乳 354毫升",
-      "category_slug": "personal-care",
-      "category_title": "個人護理",
-      "stores_count": 8,
-      "top3": [
-        {
-          "rank": 1,
-          "store_code": "SASA",
-          "store": "莎莎",
-          "price": 121.8,
-          "unit_price": 34.41,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        },
-        {
-          "rank": 2,
-          "store_code": "AEON",
-          "store": "AEON",
-          "price": 130.5,
-          "unit_price": 36.86,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 7.1,
-          "is_cheapest": false,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        },
-        {
-          "rank": 3,
-          "store_code": "LUNGFUNG",
-          "store": "龍豐",
-          "price": 136.0,
-          "unit_price": 38.42,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 11.7,
-          "is_cheapest": false,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        }
-      ],
-      "tied_cutoff_stores": [],
-      "all_store_prices": {
-        "SASA": 121.8,
-        "AEON": 130.5,
-        "LUNGFUNG": 136.0,
-        "WELLCOME": 159.0,
-        "JASONS": 164.0,
-        "PARKNSHOP": 174.0,
-        "WATSONS": 174.0,
-        "MANNINGS": 174.0
-      }
-    },
-    {
       "id": "P000001575",
       "brand": "曼秀雷敦",
       "name": "薄荷潤唇膏 (藥用 SPF15) 3.5克",
@@ -18242,6 +18179,69 @@
         "MANNINGS": 26.0,
         "SASA": 26.0,
         "JASONS": 28.0
+      }
+    },
+    {
+      "id": "P000002909",
+      "brand": "艾惟諾",
+      "name": "天然燕麥高效舒緩保濕乳 354毫升",
+      "category_slug": "personal-care",
+      "category_title": "個人護理",
+      "stores_count": 8,
+      "top3": [
+        {
+          "rank": 1,
+          "store_code": "AEON",
+          "store": "AEON",
+          "price": 130.5,
+          "unit_price": 36.86,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 1,
+          "store_code": "SASA",
+          "store": "莎莎",
+          "price": 130.5,
+          "unit_price": 36.86,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 3,
+          "store_code": "LUNGFUNG",
+          "store": "龍豐",
+          "price": 136.0,
+          "unit_price": 38.42,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 4.2,
+          "is_cheapest": false,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        }
+      ],
+      "tied_cutoff_stores": [],
+      "all_store_prices": {
+        "AEON": 130.5,
+        "SASA": 130.5,
+        "LUNGFUNG": 136.0,
+        "WELLCOME": 159.0,
+        "JASONS": 164.0,
+        "PARKNSHOP": 174.0,
+        "WATSONS": 174.0,
+        "MANNINGS": 174.0
       }
     },
     {
@@ -18892,8 +18892,8 @@
         },
         {
           "rank": 2,
-          "store_code": "JASONS",
-          "store": "Market Place",
+          "store_code": "PARKNSHOP",
+          "store": "百佳",
           "price": 92.9,
           "unit_price": 1.16,
           "unit_label": "每100克",
@@ -18905,14 +18905,14 @@
           "effective_pending": false
         },
         {
-          "rank": 3,
-          "store_code": "AEON",
-          "store": "AEON",
-          "price": 94.9,
-          "unit_price": 1.19,
+          "rank": 2,
+          "store_code": "JASONS",
+          "store": "Market Place",
+          "price": 92.9,
+          "unit_price": 1.16,
           "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 2.3,
+          "diff_pct_vs_cheapest": 0.1,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
@@ -18922,9 +18922,9 @@
       "tied_cutoff_stores": [],
       "all_store_prices": {
         "WELLCOME": 92.8,
+        "PARKNSHOP": 92.9,
         "JASONS": 92.9,
-        "AEON": 94.9,
-        "PARKNSHOP": 96.9
+        "AEON": 94.9
       }
     },
     {
@@ -22936,10 +22936,10 @@
       "top3": [
         {
           "rank": 1,
-          "store_code": "MANNINGS",
-          "store": "萬寧",
-          "price": 109.0,
-          "unit_price": 29.07,
+          "store_code": "WATSONS",
+          "store": "屈臣氏",
+          "price": 115.5,
+          "unit_price": 30.8,
           "unit_label": "每100克",
           "unit_pending": false,
           "diff_pct_vs_cheapest": 0.0,
@@ -22950,27 +22950,27 @@
         },
         {
           "rank": 2,
-          "store_code": "WATSONS",
-          "store": "屈臣氏",
-          "price": 115.5,
-          "unit_price": 30.8,
-          "unit_label": "每100克",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 6.0,
-          "is_cheapest": false,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        },
-        {
-          "rank": 3,
           "store_code": "PARKNSHOP",
           "store": "百佳",
           "price": 122.5,
           "unit_price": 32.67,
           "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 12.4,
+          "diff_pct_vs_cheapest": 6.1,
+          "is_cheapest": false,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 2,
+          "store_code": "WELLCOME",
+          "store": "惠康",
+          "price": 122.5,
+          "unit_price": 32.67,
+          "unit_label": "每100克",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 6.1,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
@@ -22978,17 +22978,17 @@
         }
       ],
       "tied_cutoff_stores": [
-        "惠康",
         "Market Place",
-        "AEON"
+        "AEON",
+        "萬寧"
       ],
       "all_store_prices": {
-        "MANNINGS": 109.0,
         "WATSONS": 115.5,
         "PARKNSHOP": 122.5,
         "WELLCOME": 122.5,
         "JASONS": 122.5,
         "AEON": 122.5,
+        "MANNINGS": 122.5,
         "LUNGFUNG": 138.0
       }
     },
@@ -24095,65 +24095,6 @@
       }
     },
     {
-      "id": "P000001711",
-      "brand": "滴露",
-      "name": "殺菌消毒噴霧 (清新香味) 450毫升",
-      "category_slug": "cleaning",
-      "category_title": "清潔用品",
-      "stores_count": 4,
-      "top3": [
-        {
-          "rank": 1,
-          "store_code": "WATSONS",
-          "store": "屈臣氏",
-          "price": 58.9,
-          "unit_price": 13.09,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": "買2件只需$99",
-          "effective_price": 49.5,
-          "effective_pending": false
-        },
-        {
-          "rank": 2,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 64.9,
-          "unit_price": 14.42,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 10.2,
-          "is_cheapest": false,
-          "promo": "買3件慳$18.80",
-          "effective_price": 58.63,
-          "effective_pending": false
-        },
-        {
-          "rank": 2,
-          "store_code": "WELLCOME",
-          "store": "惠康",
-          "price": 64.9,
-          "unit_price": 14.42,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 10.2,
-          "is_cheapest": false,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        }
-      ],
-      "tied_cutoff_stores": [],
-      "all_store_prices": {
-        "WATSONS": 58.9,
-        "PARKNSHOP": 64.9,
-        "WELLCOME": 64.9,
-        "JASONS": 68.0
-      }
-    },
-    {
       "id": "P000001200",
       "brand": "碧麗珠",
       "name": "家具護理噴蠟 - 清新檸檬 330毫升",
@@ -24269,6 +24210,65 @@
         "WATSONS": 8.9,
         "WELLCOME": 9.0,
         "JASONS": 10.0
+      }
+    },
+    {
+      "id": "P000001711",
+      "brand": "滴露",
+      "name": "殺菌消毒噴霧 (清新香味) 450毫升",
+      "category_slug": "cleaning",
+      "category_title": "清潔用品",
+      "stores_count": 4,
+      "top3": [
+        {
+          "rank": 1,
+          "store_code": "WELLCOME",
+          "store": "惠康",
+          "price": 58.9,
+          "unit_price": 13.09,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 1,
+          "store_code": "JASONS",
+          "store": "Market Place",
+          "price": 58.9,
+          "unit_price": 13.09,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 1,
+          "store_code": "WATSONS",
+          "store": "屈臣氏",
+          "price": 58.9,
+          "unit_price": 13.09,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": "買2件只需$99",
+          "effective_price": 49.5,
+          "effective_pending": false
+        }
+      ],
+      "tied_cutoff_stores": [],
+      "all_store_prices": {
+        "WELLCOME": 58.9,
+        "JASONS": 58.9,
+        "WATSONS": 58.9,
+        "PARKNSHOP": 64.9
       }
     },
     {
@@ -25229,6 +25229,65 @@
       }
     },
     {
+      "id": "P000003564",
+      "brand": "明治",
+      "name": "新鮮牛奶飲品 236毫升",
+      "category_slug": "milk",
+      "category_title": "牛奶",
+      "stores_count": 4,
+      "top3": [
+        {
+          "rank": 1,
+          "store_code": "PARKNSHOP",
+          "store": "百佳",
+          "price": 8.0,
+          "unit_price": 3.39,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": "買2件慳$2.50",
+          "effective_price": 6.75,
+          "effective_pending": false
+        },
+        {
+          "rank": 2,
+          "store_code": "WELLCOME",
+          "store": "惠康",
+          "price": 10.5,
+          "unit_price": 4.45,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 31.2,
+          "is_cheapest": false,
+          "promo": "買2件$15.50",
+          "effective_price": 7.75,
+          "effective_pending": false
+        },
+        {
+          "rank": 3,
+          "store_code": "JASONS",
+          "store": "Market Place",
+          "price": 11.0,
+          "unit_price": 4.66,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 37.5,
+          "is_cheapest": false,
+          "promo": "買2件$15.50",
+          "effective_price": 7.75,
+          "effective_pending": false
+        }
+      ],
+      "tied_cutoff_stores": [],
+      "all_store_prices": {
+        "PARKNSHOP": 8.0,
+        "WELLCOME": 10.5,
+        "JASONS": 11.0,
+        "AEON": 11.9
+      }
+    },
+    {
       "id": "P000000946",
       "brand": "保利",
       "name": "高鈣低脂牛奶飲品 1公升 x 3",
@@ -25403,65 +25462,6 @@
         "PARKNSHOP": 9.5,
         "WELLCOME": 9.5,
         "JASONS": 9.8
-      }
-    },
-    {
-      "id": "P000005264",
-      "brand": "十字牌 十字奶",
-      "name": "芒果木瓜低脂牛奶飲品 236毫升",
-      "category_slug": "milk",
-      "category_title": "牛奶",
-      "stores_count": 4,
-      "top3": [
-        {
-          "rank": 1,
-          "store_code": "AEON",
-          "store": "AEON",
-          "price": 6.5,
-          "unit_price": 2.75,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": "買2件$11.90",
-          "effective_price": 5.95,
-          "effective_pending": false
-        },
-        {
-          "rank": 2,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 7.5,
-          "unit_price": 3.18,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 15.4,
-          "is_cheapest": false,
-          "promo": "買3件慳$7.50",
-          "effective_price": 5.0,
-          "effective_pending": false
-        },
-        {
-          "rank": 3,
-          "store_code": "WELLCOME",
-          "store": "惠康",
-          "price": 8.5,
-          "unit_price": 3.6,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 30.8,
-          "is_cheapest": false,
-          "promo": "買3件$15.00",
-          "effective_price": 5.0,
-          "effective_pending": false
-        }
-      ],
-      "tied_cutoff_stores": [],
-      "all_store_prices": {
-        "AEON": 6.5,
-        "PARKNSHOP": 7.5,
-        "WELLCOME": 8.5,
-        "JASONS": 9.0
       }
     },
     {
