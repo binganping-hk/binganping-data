@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2026-12-19",
-  "generated_at_hkt": "2026-12-19T16:59:04+08:00",
+  "observed_date": "2026-12-20",
+  "generated_at_hkt": "2026-12-20T13:10:05+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2026-12-19.csv",
-  "sha256": "b67e9de8999e218d0ca47035533775e44cce9e1126e98617e60d20dc57e634e1",
-  "rows": 7858,
+  "source_file": "2026-12-20.csv",
+  "sha256": "c1719c517f5dd1f9a7bb38e7edeb8e15c533915b0621aee1208f3ad07fbaeaae",
+  "rows": 7857,
   "products": 2765,
   "comparable_products": 2035,
-  "promo_rows": 2533,
+  "promo_rows": 2534,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "categories": [
     {
@@ -3971,7 +3971,7 @@
       "products": 412,
       "comparable": 349,
       "median_spread_pct": 20.4,
-      "promos": 250,
+      "promos": 251,
       "store_stats": [
         {
           "code": "LUNGFUNG",
@@ -4017,8 +4017,8 @@
           "name": "AEON",
           "rows": 101,
           "products": 101,
-          "promos": 15,
-          "promo_share": 0.1485148514851485,
+          "promos": 16,
+          "promo_share": 0.15841584158415842,
           "contests": 90,
           "wins": 18,
           "ties": 28,
@@ -4034,8 +4034,8 @@
           "promo_share": 0.1919191919191919,
           "contests": 287,
           "wins": 22,
-          "ties": 97,
-          "win_share": 0.2456445993031359,
+          "ties": 96,
+          "win_share": 0.24390243902439024,
           "price_index": 100.0
         },
         {
@@ -4046,9 +4046,9 @@
           "promos": 40,
           "promo_share": 0.1606425702811245,
           "contests": 237,
-          "wins": 9,
-          "ties": 85,
-          "win_share": 0.21729957805907174,
+          "wins": 10,
+          "ties": 84,
+          "win_share": 0.21940928270042195,
           "price_index": 100.0
         },
         {
@@ -4075,7 +4075,7 @@
           "wins": 0,
           "ties": 24,
           "win_share": 0.06217616580310881,
-          "price_index": 100.26385224274408
+          "price_index": 100.25706940874038
         },
         {
           "code": "DCHFOOD",
@@ -4952,7 +4952,7 @@
           "wins": 3,
           "ties": 0,
           "win_share": 0.5,
-          "price_index": 99.24715797211793
+          "price_index": 99.27466277893797
         },
         {
           "code": "PARKNSHOP",
@@ -4962,9 +4962,9 @@
           "promos": 0,
           "promo_share": 0.0,
           "contests": 11,
-          "wins": 1,
+          "wins": 2,
           "ties": 5,
-          "win_share": 0.3181818181818182,
+          "win_share": 0.4090909090909091,
           "price_index": 100.0
         },
         {
@@ -4975,9 +4975,9 @@
           "promos": 0,
           "promo_share": 0.0,
           "contests": 28,
-          "wins": 5,
+          "wins": 4,
           "ties": 22,
-          "win_share": 0.5714285714285714,
+          "win_share": 0.5357142857142857,
           "price_index": 100.0
         },
         {
@@ -5238,10 +5238,10 @@
           "top3": [
             {
               "rank": 1,
-              "store_code": "WELLCOME",
-              "store": "惠康",
-              "price": 92.8,
-              "unit_price": 1.16,
+              "store_code": "PARKNSHOP",
+              "store": "百佳",
+              "price": 89.9,
+              "unit_price": 1.12,
               "unit_label": "每100克",
               "unit_pending": false,
               "diff_pct_vs_cheapest": 0.0,
@@ -5252,27 +5252,27 @@
             },
             {
               "rank": 2,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 92.9,
+              "store_code": "WELLCOME",
+              "store": "惠康",
+              "price": 92.8,
               "unit_price": 1.16,
               "unit_label": "每100克",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.1,
+              "diff_pct_vs_cheapest": 3.2,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
               "effective_pending": false
             },
             {
-              "rank": 2,
+              "rank": 3,
               "store_code": "JASONS",
               "store": "Market Place",
               "price": 92.9,
               "unit_price": 1.16,
               "unit_label": "每100克",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.1,
+              "diff_pct_vs_cheapest": 3.3,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
@@ -5281,8 +5281,8 @@
           ],
           "tied_cutoff_stores": [],
           "all_store_prices": {
+            "PARKNSHOP": 89.9,
             "WELLCOME": 92.8,
-            "PARKNSHOP": 92.9,
             "JASONS": 92.9,
             "AEON": 94.9
           }
@@ -18878,10 +18878,10 @@
       "top3": [
         {
           "rank": 1,
-          "store_code": "WELLCOME",
-          "store": "惠康",
-          "price": 92.8,
-          "unit_price": 1.16,
+          "store_code": "PARKNSHOP",
+          "store": "百佳",
+          "price": 89.9,
+          "unit_price": 1.12,
           "unit_label": "每100克",
           "unit_pending": false,
           "diff_pct_vs_cheapest": 0.0,
@@ -18892,27 +18892,27 @@
         },
         {
           "rank": 2,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 92.9,
+          "store_code": "WELLCOME",
+          "store": "惠康",
+          "price": 92.8,
           "unit_price": 1.16,
           "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.1,
+          "diff_pct_vs_cheapest": 3.2,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
           "effective_pending": false
         },
         {
-          "rank": 2,
+          "rank": 3,
           "store_code": "JASONS",
           "store": "Market Place",
           "price": 92.9,
           "unit_price": 1.16,
           "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.1,
+          "diff_pct_vs_cheapest": 3.3,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
@@ -18921,8 +18921,8 @@
       ],
       "tied_cutoff_stores": [],
       "all_store_prices": {
+        "PARKNSHOP": 89.9,
         "WELLCOME": 92.8,
-        "PARKNSHOP": 92.9,
         "JASONS": 92.9,
         "AEON": 94.9
       }
