@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2026-12-21",
-  "generated_at_hkt": "2026-12-21T17:27:02+08:00",
+  "observed_date": "2026-12-22",
+  "generated_at_hkt": "2026-12-22T13:23:42+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2026-12-21.csv",
-  "sha256": "6faa822641f06fbd977ffc5f6c13063ba2f4a2ddb2a491f3f826d472b6a5f09e",
-  "rows": 7855,
+  "source_file": "2026-12-22.csv",
+  "sha256": "9f2f552a39036abb9b47080c7288fd2245ef30824d9ac37dc94fa7091f0df253",
+  "rows": 7856,
   "products": 2763,
   "comparable_products": 2034,
-  "promo_rows": 2559,
+  "promo_rows": 2544,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "categories": [
     {
@@ -1793,15 +1793,15 @@
       "products": 25,
       "comparable": 18,
       "median_spread_pct": 4.1,
-      "promos": 54,
+      "promos": 53,
       "store_stats": [
         {
           "code": "AEON",
           "name": "AEON",
           "rows": 10,
           "products": 10,
-          "promos": 7,
-          "promo_share": 0.7,
+          "promos": 6,
+          "promo_share": 0.6,
           "contests": 10,
           "wins": 5,
           "ties": 3,
@@ -2041,14 +2041,14 @@
               "rank": 1,
               "store_code": "AEON",
               "store": "AEON",
-              "price": 33.9,
-              "unit_price": 3.39,
+              "price": 31.0,
+              "unit_price": 3.1,
               "unit_label": "每卷",
               "unit_pending": false,
               "diff_pct_vs_cheapest": 0.0,
               "is_cheapest": true,
-              "promo": "買2件$59.90",
-              "effective_price": 29.95,
+              "promo": null,
+              "effective_price": null,
               "effective_pending": false
             },
             {
@@ -2059,7 +2059,7 @@
               "unit_price": 4.09,
               "unit_label": "每卷",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 20.6,
+              "diff_pct_vs_cheapest": 31.9,
               "is_cheapest": false,
               "promo": "買2件慳$23.80",
               "effective_price": 29.0,
@@ -2073,7 +2073,7 @@
               "unit_price": 4.09,
               "unit_label": "每卷",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 20.6,
+              "diff_pct_vs_cheapest": 31.9,
               "is_cheapest": false,
               "promo": "買2件只需$58",
               "effective_price": 29.0,
@@ -2082,7 +2082,7 @@
           ],
           "tied_cutoff_stores": [],
           "all_store_prices": {
-            "AEON": 33.9,
+            "AEON": 31.0,
             "PARKNSHOP": 40.9,
             "WATSONS": 40.9,
             "WELLCOME": 41.0,
@@ -2574,7 +2574,7 @@
       "rows": 138,
       "products": 37,
       "comparable": 28,
-      "median_spread_pct": 27.0,
+      "median_spread_pct": 24.5,
       "promos": 21,
       "store_stats": [
         {
@@ -2772,8 +2772,8 @@
               "rank": 1,
               "store_code": "WATSONS",
               "store": "屈臣氏",
-              "price": 20.0,
-              "unit_price": 2.22,
+              "price": 38.0,
+              "unit_price": 4.22,
               "unit_label": "每100毫升",
               "unit_pending": false,
               "diff_pct_vs_cheapest": 0.0,
@@ -2790,7 +2790,7 @@
               "unit_price": 5.11,
               "unit_label": "每100毫升",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 130.0,
+              "diff_pct_vs_cheapest": 21.1,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
@@ -2799,7 +2799,7 @@
           ],
           "tied_cutoff_stores": [],
           "all_store_prices": {
-            "WATSONS": 20.0,
+            "WATSONS": 38.0,
             "AEON": 46.0
           }
         },
@@ -3967,11 +3967,11 @@
       "title": "個人護理",
       "group": "個人護理",
       "path": "/category/personal-care/",
-      "rows": 1623,
+      "rows": 1624,
       "products": 412,
       "comparable": 349,
       "median_spread_pct": 20.4,
-      "promos": 251,
+      "promos": 252,
       "store_stats": [
         {
           "code": "LUNGFUNG",
@@ -3981,9 +3981,9 @@
           "promos": 0,
           "promo_share": 0.0,
           "contests": 150,
-          "wins": 120,
-          "ties": 4,
-          "win_share": 0.8133333333333334,
+          "wins": 119,
+          "ties": 5,
+          "win_share": 0.81,
           "price_index": 83.95465128585036
         },
         {
@@ -4041,14 +4041,14 @@
         {
           "code": "MANNINGS",
           "name": "萬寧",
-          "rows": 249,
-          "products": 249,
-          "promos": 40,
-          "promo_share": 0.1606425702811245,
-          "contests": 237,
+          "rows": 250,
+          "products": 250,
+          "promos": 41,
+          "promo_share": 0.164,
+          "contests": 238,
           "wins": 10,
-          "ties": 84,
-          "win_share": 0.21940928270042195,
+          "ties": 85,
+          "win_share": 0.22058823529411764,
           "price_index": 100.0
         },
         {
@@ -4075,7 +4075,7 @@
           "wins": 0,
           "ties": 24,
           "win_share": 0.06217616580310881,
-          "price_index": 100.25706940874038
+          "price_index": 100.26385224274408
         },
         {
           "code": "DCHFOOD",
@@ -4952,7 +4952,7 @@
           "wins": 3,
           "ties": 0,
           "win_share": 0.5,
-          "price_index": 99.27466277893797
+          "price_index": 99.24715797211793
         },
         {
           "code": "PARKNSHOP",
@@ -4962,9 +4962,9 @@
           "promos": 0,
           "promo_share": 0.0,
           "contests": 11,
-          "wins": 2,
+          "wins": 1,
           "ties": 5,
-          "win_share": 0.4090909090909091,
+          "win_share": 0.3181818181818182,
           "price_index": 100.0
         },
         {
@@ -4975,9 +4975,9 @@
           "promos": 0,
           "promo_share": 0.0,
           "contests": 28,
-          "wins": 4,
+          "wins": 5,
           "ties": 22,
-          "win_share": 0.5357142857142857,
+          "win_share": 0.5714285714285714,
           "price_index": 100.0
         },
         {
@@ -5238,10 +5238,10 @@
           "top3": [
             {
               "rank": 1,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 89.9,
-              "unit_price": 1.12,
+              "store_code": "WELLCOME",
+              "store": "惠康",
+              "price": 92.8,
+              "unit_price": 1.16,
               "unit_label": "每100克",
               "unit_pending": false,
               "diff_pct_vs_cheapest": 0.0,
@@ -5252,27 +5252,27 @@
             },
             {
               "rank": 2,
-              "store_code": "WELLCOME",
-              "store": "惠康",
-              "price": 92.8,
+              "store_code": "PARKNSHOP",
+              "store": "百佳",
+              "price": 92.9,
               "unit_price": 1.16,
               "unit_label": "每100克",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 3.2,
+              "diff_pct_vs_cheapest": 0.1,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
               "effective_pending": false
             },
             {
-              "rank": 3,
+              "rank": 2,
               "store_code": "JASONS",
               "store": "Market Place",
               "price": 92.9,
               "unit_price": 1.16,
               "unit_label": "每100克",
               "unit_pending": false,
-              "diff_pct_vs_cheapest": 3.3,
+              "diff_pct_vs_cheapest": 0.1,
               "is_cheapest": false,
               "promo": null,
               "effective_price": null,
@@ -5281,8 +5281,8 @@
           ],
           "tied_cutoff_stores": [],
           "all_store_prices": {
-            "PARKNSHOP": 89.9,
             "WELLCOME": 92.8,
+            "PARKNSHOP": 92.9,
             "JASONS": 92.9,
             "AEON": 94.9
           }
@@ -6554,7 +6554,7 @@
       "products": 23,
       "comparable": 18,
       "median_spread_pct": 1.7,
-      "promos": 20,
+      "promos": 21,
       "store_stats": [
         {
           "code": "LUNGFUNG",
@@ -6639,8 +6639,8 @@
           "name": "萬寧",
           "rows": 16,
           "products": 16,
-          "promos": 0,
-          "promo_share": 0.0,
+          "promos": 1,
+          "promo_share": 0.0625,
           "contests": 16,
           "wins": 1,
           "ties": 7,
@@ -9141,7 +9141,7 @@
       "products": 208,
       "comparable": 168,
       "median_spread_pct": 12.9,
-      "promos": 300,
+      "promos": 299,
       "store_stats": [
         {
           "code": "DCHFOOD",
@@ -9167,7 +9167,7 @@
           "wins": 36,
           "ties": 15,
           "win_share": 0.4264705882352941,
-          "price_index": 99.87305494287472
+          "price_index": 99.90502932073993
         },
         {
           "code": "PARKNSHOP",
@@ -9177,9 +9177,9 @@
           "promos": 109,
           "promo_share": 0.6228571428571429,
           "contests": 146,
-          "wins": 18,
-          "ties": 32,
-          "win_share": 0.2328767123287671,
+          "wins": 17,
+          "ties": 31,
+          "win_share": 0.2226027397260274,
           "price_index": 100.0
         },
         {
@@ -9187,8 +9187,8 @@
           "name": "惠康",
           "rows": 154,
           "products": 154,
-          "promos": 76,
-          "promo_share": 0.4935064935064935,
+          "promos": 75,
+          "promo_share": 0.487012987012987,
           "contests": 150,
           "wins": 26,
           "ties": 58,
@@ -9200,8 +9200,8 @@
           "name": "Market Place",
           "rows": 140,
           "products": 140,
-          "promos": 71,
-          "promo_share": 0.5071428571428571,
+          "promos": 70,
+          "promo_share": 0.5,
           "contests": 140,
           "wins": 1,
           "ties": 47,
@@ -9213,12 +9213,12 @@
           "name": "屈臣氏",
           "rows": 34,
           "products": 34,
-          "promos": 12,
-          "promo_share": 0.35294117647058826,
+          "promos": 13,
+          "promo_share": 0.38235294117647056,
           "contests": 34,
-          "wins": 10,
-          "ties": 5,
-          "win_share": 0.36764705882352944,
+          "wins": 11,
+          "ties": 4,
+          "win_share": 0.38235294117647056,
           "price_index": 100.0
         }
       ],
@@ -9519,6 +9519,69 @@
           }
         },
         {
+          "id": "P000001917",
+          "brand": "道地",
+          "name": "蜂蜜綠茶 250毫升 x 6",
+          "category_slug": "drinks",
+          "category_title": "飲品",
+          "stores_count": 6,
+          "top3": [
+            {
+              "rank": 1,
+              "store_code": "WATSONS",
+              "store": "屈臣氏",
+              "price": 14.0,
+              "unit_price": 0.93,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 2,
+              "store_code": "PARKNSHOP",
+              "store": "百佳",
+              "price": 16.5,
+              "unit_price": 1.1,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 17.9,
+              "is_cheapest": false,
+              "promo": "買3件慳$9.50",
+              "effective_price": 13.33,
+              "effective_pending": false
+            },
+            {
+              "rank": 2,
+              "store_code": "WELLCOME",
+              "store": "惠康",
+              "price": 16.5,
+              "unit_price": 1.1,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 17.9,
+              "is_cheapest": false,
+              "promo": "買3件$45.00",
+              "effective_price": 15.0,
+              "effective_pending": false
+            }
+          ],
+          "tied_cutoff_stores": [
+            "Market Place"
+          ],
+          "all_store_prices": {
+            "WATSONS": 14.0,
+            "PARKNSHOP": 16.5,
+            "WELLCOME": 16.5,
+            "JASONS": 16.5,
+            "DCHFOOD": 18.0,
+            "AEON": 18.9
+          }
+        },
+        {
           "id": "P000001345",
           "brand": "水動樂",
           "name": "電解質補充飲品 - 樽裝 500毫升",
@@ -9577,69 +9640,6 @@
             "PARKNSHOP": 9.5,
             "WATSONS": 9.5,
             "AEON": 9.9
-          }
-        },
-        {
-          "id": "P000001917",
-          "brand": "道地",
-          "name": "蜂蜜綠茶 250毫升 x 6",
-          "category_slug": "drinks",
-          "category_title": "飲品",
-          "stores_count": 6,
-          "top3": [
-            {
-              "rank": 1,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 16.5,
-              "unit_price": 1.1,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": "買3件慳$9.50",
-              "effective_price": 13.33,
-              "effective_pending": false
-            },
-            {
-              "rank": 1,
-              "store_code": "WELLCOME",
-              "store": "惠康",
-              "price": 16.5,
-              "unit_price": 1.1,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": "買3件$45.00",
-              "effective_price": 15.0,
-              "effective_pending": false
-            },
-            {
-              "rank": 1,
-              "store_code": "JASONS",
-              "store": "Market Place",
-              "price": 16.5,
-              "unit_price": 1.1,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": "買3件$45.00",
-              "effective_price": 15.0,
-              "effective_pending": false
-            }
-          ],
-          "tied_cutoff_stores": [
-            "屈臣氏"
-          ],
-          "all_store_prices": {
-            "PARKNSHOP": 16.5,
-            "WELLCOME": 16.5,
-            "JASONS": 16.5,
-            "WATSONS": 16.5,
-            "DCHFOOD": 18.0,
-            "AEON": 18.9
           }
         },
         {
@@ -9831,6 +9831,66 @@
           }
         },
         {
+          "id": "P000000252",
+          "brand": "陽光",
+          "name": "檸檬茶 250毫升 x 6",
+          "category_slug": "drinks",
+          "category_title": "飲品",
+          "stores_count": 5,
+          "top3": [
+            {
+              "rank": 1,
+              "store_code": "WELLCOME",
+              "store": "惠康",
+              "price": 14.0,
+              "unit_price": 0.93,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 1,
+              "store_code": "JASONS",
+              "store": "Market Place",
+              "price": 14.0,
+              "unit_price": 0.93,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 3,
+              "store_code": "PARKNSHOP",
+              "store": "百佳",
+              "price": 17.0,
+              "unit_price": 1.13,
+              "unit_label": "每100毫升",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 21.4,
+              "is_cheapest": false,
+              "promo": "買2件慳$6.00",
+              "effective_price": 14.0,
+              "effective_pending": false
+            }
+          ],
+          "tied_cutoff_stores": [],
+          "all_store_prices": {
+            "WELLCOME": 14.0,
+            "JASONS": 14.0,
+            "PARKNSHOP": 17.0,
+            "AEON": 17.9,
+            "DCHFOOD": 25.0
+          }
+        },
+        {
           "id": "P000000117",
           "brand": "立頓",
           "name": "金裝倍醇奶茶 16.5克 x 10",
@@ -9888,66 +9948,6 @@
             "PARKNSHOP": 32.9,
             "WELLCOME": 36.0,
             "JASONS": 37.0
-          }
-        },
-        {
-          "id": "P000000252",
-          "brand": "陽光",
-          "name": "檸檬茶 250毫升 x 6",
-          "category_slug": "drinks",
-          "category_title": "飲品",
-          "stores_count": 5,
-          "top3": [
-            {
-              "rank": 1,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 17.0,
-              "unit_price": 1.13,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": "買2件慳$6.00",
-              "effective_price": 14.0,
-              "effective_pending": false
-            },
-            {
-              "rank": 2,
-              "store_code": "AEON",
-              "store": "AEON",
-              "price": 17.9,
-              "unit_price": 1.19,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 5.3,
-              "is_cheapest": false,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            },
-            {
-              "rank": 3,
-              "store_code": "WELLCOME",
-              "store": "惠康",
-              "price": 18.5,
-              "unit_price": 1.23,
-              "unit_label": "每100毫升",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 8.8,
-              "is_cheapest": false,
-              "promo": "買2件$28.00",
-              "effective_price": 14.0,
-              "effective_pending": false
-            }
-          ],
-          "tied_cutoff_stores": [],
-          "all_store_prices": {
-            "PARKNSHOP": 17.0,
-            "AEON": 17.9,
-            "WELLCOME": 18.5,
-            "JASONS": 18.9,
-            "DCHFOOD": 25.0
           }
         },
         {
@@ -10020,7 +10020,7 @@
       "rows": 749,
       "products": 299,
       "comparable": 207,
-      "median_spread_pct": 12.7,
+      "median_spread_pct": 12.5,
       "promos": 350,
       "store_stats": [
         {
@@ -10084,8 +10084,8 @@
           "promo_share": 0.5165289256198347,
           "contests": 161,
           "wins": 50,
-          "ties": 42,
-          "win_share": 0.4409937888198758,
+          "ties": 43,
+          "win_share": 0.4440993788819876,
           "price_index": 100.0
         },
         {
@@ -16384,14 +16384,14 @@
           "rank": 1,
           "store_code": "AEON",
           "store": "AEON",
-          "price": 33.9,
-          "unit_price": 3.39,
+          "price": 31.0,
+          "unit_price": 3.1,
           "unit_label": "每卷",
           "unit_pending": false,
           "diff_pct_vs_cheapest": 0.0,
           "is_cheapest": true,
-          "promo": "買2件$59.90",
-          "effective_price": 29.95,
+          "promo": null,
+          "effective_price": null,
           "effective_pending": false
         },
         {
@@ -16402,7 +16402,7 @@
           "unit_price": 4.09,
           "unit_label": "每卷",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 20.6,
+          "diff_pct_vs_cheapest": 31.9,
           "is_cheapest": false,
           "promo": "買2件慳$23.80",
           "effective_price": 29.0,
@@ -16416,7 +16416,7 @@
           "unit_price": 4.09,
           "unit_label": "每卷",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 20.6,
+          "diff_pct_vs_cheapest": 31.9,
           "is_cheapest": false,
           "promo": "買2件只需$58",
           "effective_price": 29.0,
@@ -16425,7 +16425,7 @@
       ],
       "tied_cutoff_stores": [],
       "all_store_prices": {
-        "AEON": 33.9,
+        "AEON": 31.0,
         "PARKNSHOP": 40.9,
         "WATSONS": 40.9,
         "WELLCOME": 41.0,
@@ -16919,8 +16919,8 @@
           "rank": 1,
           "store_code": "WATSONS",
           "store": "屈臣氏",
-          "price": 20.0,
-          "unit_price": 2.22,
+          "price": 38.0,
+          "unit_price": 4.22,
           "unit_label": "每100毫升",
           "unit_pending": false,
           "diff_pct_vs_cheapest": 0.0,
@@ -16937,7 +16937,7 @@
           "unit_price": 5.11,
           "unit_label": "每100毫升",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 130.0,
+          "diff_pct_vs_cheapest": 21.1,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
@@ -16946,7 +16946,7 @@
       ],
       "tied_cutoff_stores": [],
       "all_store_prices": {
-        "WATSONS": 20.0,
+        "WATSONS": 38.0,
         "AEON": 46.0
       }
     },
@@ -18878,10 +18878,10 @@
       "top3": [
         {
           "rank": 1,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 89.9,
-          "unit_price": 1.12,
+          "store_code": "WELLCOME",
+          "store": "惠康",
+          "price": 92.8,
+          "unit_price": 1.16,
           "unit_label": "每100克",
           "unit_pending": false,
           "diff_pct_vs_cheapest": 0.0,
@@ -18892,27 +18892,27 @@
         },
         {
           "rank": 2,
-          "store_code": "WELLCOME",
-          "store": "惠康",
-          "price": 92.8,
+          "store_code": "PARKNSHOP",
+          "store": "百佳",
+          "price": 92.9,
           "unit_price": 1.16,
           "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 3.2,
+          "diff_pct_vs_cheapest": 0.1,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
           "effective_pending": false
         },
         {
-          "rank": 3,
+          "rank": 2,
           "store_code": "JASONS",
           "store": "Market Place",
           "price": 92.9,
           "unit_price": 1.16,
           "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 3.3,
+          "diff_pct_vs_cheapest": 0.1,
           "is_cheapest": false,
           "promo": null,
           "effective_price": null,
@@ -18921,8 +18921,8 @@
       ],
       "tied_cutoff_stores": [],
       "all_store_prices": {
-        "PARKNSHOP": 89.9,
         "WELLCOME": 92.8,
+        "PARKNSHOP": 92.9,
         "JASONS": 92.9,
         "AEON": 94.9
       }
@@ -22392,6 +22392,69 @@
       }
     },
     {
+      "id": "P000001917",
+      "brand": "道地",
+      "name": "蜂蜜綠茶 250毫升 x 6",
+      "category_slug": "drinks",
+      "category_title": "飲品",
+      "stores_count": 6,
+      "top3": [
+        {
+          "rank": 1,
+          "store_code": "WATSONS",
+          "store": "屈臣氏",
+          "price": 14.0,
+          "unit_price": 0.93,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 2,
+          "store_code": "PARKNSHOP",
+          "store": "百佳",
+          "price": 16.5,
+          "unit_price": 1.1,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 17.9,
+          "is_cheapest": false,
+          "promo": "買3件慳$9.50",
+          "effective_price": 13.33,
+          "effective_pending": false
+        },
+        {
+          "rank": 2,
+          "store_code": "WELLCOME",
+          "store": "惠康",
+          "price": 16.5,
+          "unit_price": 1.1,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 17.9,
+          "is_cheapest": false,
+          "promo": "買3件$45.00",
+          "effective_price": 15.0,
+          "effective_pending": false
+        }
+      ],
+      "tied_cutoff_stores": [
+        "Market Place"
+      ],
+      "all_store_prices": {
+        "WATSONS": 14.0,
+        "PARKNSHOP": 16.5,
+        "WELLCOME": 16.5,
+        "JASONS": 16.5,
+        "DCHFOOD": 18.0,
+        "AEON": 18.9
+      }
+    },
+    {
       "id": "P000001345",
       "brand": "水動樂",
       "name": "電解質補充飲品 - 樽裝 500毫升",
@@ -22450,69 +22513,6 @@
         "PARKNSHOP": 9.5,
         "WATSONS": 9.5,
         "AEON": 9.9
-      }
-    },
-    {
-      "id": "P000001917",
-      "brand": "道地",
-      "name": "蜂蜜綠茶 250毫升 x 6",
-      "category_slug": "drinks",
-      "category_title": "飲品",
-      "stores_count": 6,
-      "top3": [
-        {
-          "rank": 1,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 16.5,
-          "unit_price": 1.1,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": "買3件慳$9.50",
-          "effective_price": 13.33,
-          "effective_pending": false
-        },
-        {
-          "rank": 1,
-          "store_code": "WELLCOME",
-          "store": "惠康",
-          "price": 16.5,
-          "unit_price": 1.1,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": "買3件$45.00",
-          "effective_price": 15.0,
-          "effective_pending": false
-        },
-        {
-          "rank": 1,
-          "store_code": "JASONS",
-          "store": "Market Place",
-          "price": 16.5,
-          "unit_price": 1.1,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": "買3件$45.00",
-          "effective_price": 15.0,
-          "effective_pending": false
-        }
-      ],
-      "tied_cutoff_stores": [
-        "屈臣氏"
-      ],
-      "all_store_prices": {
-        "PARKNSHOP": 16.5,
-        "WELLCOME": 16.5,
-        "JASONS": 16.5,
-        "WATSONS": 16.5,
-        "DCHFOOD": 18.0,
-        "AEON": 18.9
       }
     },
     {
@@ -22704,6 +22704,66 @@
       }
     },
     {
+      "id": "P000000252",
+      "brand": "陽光",
+      "name": "檸檬茶 250毫升 x 6",
+      "category_slug": "drinks",
+      "category_title": "飲品",
+      "stores_count": 5,
+      "top3": [
+        {
+          "rank": 1,
+          "store_code": "WELLCOME",
+          "store": "惠康",
+          "price": 14.0,
+          "unit_price": 0.93,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 1,
+          "store_code": "JASONS",
+          "store": "Market Place",
+          "price": 14.0,
+          "unit_price": 0.93,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 3,
+          "store_code": "PARKNSHOP",
+          "store": "百佳",
+          "price": 17.0,
+          "unit_price": 1.13,
+          "unit_label": "每100毫升",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 21.4,
+          "is_cheapest": false,
+          "promo": "買2件慳$6.00",
+          "effective_price": 14.0,
+          "effective_pending": false
+        }
+      ],
+      "tied_cutoff_stores": [],
+      "all_store_prices": {
+        "WELLCOME": 14.0,
+        "JASONS": 14.0,
+        "PARKNSHOP": 17.0,
+        "AEON": 17.9,
+        "DCHFOOD": 25.0
+      }
+    },
+    {
       "id": "P000000117",
       "brand": "立頓",
       "name": "金裝倍醇奶茶 16.5克 x 10",
@@ -22761,66 +22821,6 @@
         "PARKNSHOP": 32.9,
         "WELLCOME": 36.0,
         "JASONS": 37.0
-      }
-    },
-    {
-      "id": "P000000252",
-      "brand": "陽光",
-      "name": "檸檬茶 250毫升 x 6",
-      "category_slug": "drinks",
-      "category_title": "飲品",
-      "stores_count": 5,
-      "top3": [
-        {
-          "rank": 1,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 17.0,
-          "unit_price": 1.13,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": "買2件慳$6.00",
-          "effective_price": 14.0,
-          "effective_pending": false
-        },
-        {
-          "rank": 2,
-          "store_code": "AEON",
-          "store": "AEON",
-          "price": 17.9,
-          "unit_price": 1.19,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 5.3,
-          "is_cheapest": false,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        },
-        {
-          "rank": 3,
-          "store_code": "WELLCOME",
-          "store": "惠康",
-          "price": 18.5,
-          "unit_price": 1.23,
-          "unit_label": "每100毫升",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 8.8,
-          "is_cheapest": false,
-          "promo": "買2件$28.00",
-          "effective_price": 14.0,
-          "effective_pending": false
-        }
-      ],
-      "tied_cutoff_stores": [],
-      "all_store_prices": {
-        "PARKNSHOP": 17.0,
-        "AEON": 17.9,
-        "WELLCOME": 18.5,
-        "JASONS": 18.9,
-        "DCHFOOD": 25.0
       }
     },
     {

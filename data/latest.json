@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2026-12-21",
-  "generated_at_hkt": "2026-12-21T17:27:02+08:00",
+  "observed_date": "2026-12-22",
+  "generated_at_hkt": "2026-12-22T13:23:42+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2026-12-21.csv",
-  "sha256": "6faa822641f06fbd977ffc5f6c13063ba2f4a2ddb2a491f3f826d472b6a5f09e",
-  "rows": 7855,
+  "source_file": "2026-12-22.csv",
+  "sha256": "9f2f552a39036abb9b47080c7288fd2245ef30824d9ac37dc94fa7091f0df253",
+  "rows": 7856,
   "products": 2763,
   "comparable_products": 2034,
-  "promo_rows": 2559,
+  "promo_rows": 2544,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "stores": [
     {
@@ -20,9 +20,9 @@
       "promos": 0,
       "promo_share": 0.0,
       "contests": 255,
-      "wins": 214,
-      "ties": 4,
-      "win_share": 0.8470588235294118,
+      "wins": 213,
+      "ties": 5,
+      "win_share": 0.8450980392156863,
       "price_index": 85.41666666666666
     },
     {
@@ -30,13 +30,13 @@
       "name": "AEON",
       "rows": 822,
       "products": 822,
-      "promos": 231,
-      "promo_share": 0.28102189781021897,
+      "promos": 232,
+      "promo_share": 0.2822384428223844,
       "contests": 766,
       "wins": 331,
       "ties": 133,
       "win_share": 0.5189295039164491,
-      "price_index": 99.41176470588235
+      "price_index": 99.42016806722688
     },
     {
       "code": "DCHFOOD",
@@ -59,9 +59,9 @@
       "promos": 861,
       "promo_share": 0.4021485287248949,
       "contests": 1576,
-      "wins": 291,
+      "wins": 289,
       "ties": 412,
-      "win_share": 0.3153553299492386,
+      "win_share": 0.31408629441624364,
       "price_index": 100.0
     },
     {
@@ -69,12 +69,12 @@
       "name": "惠康",
       "rows": 1839,
       "products": 1839,
-      "promos": 680,
-      "promo_share": 0.36976617727025557,
+      "promos": 670,
+      "promo_share": 0.3643284393692224,
       "contests": 1785,
-      "wins": 232,
-      "ties": 664,
-      "win_share": 0.31596638655462184,
+      "wins": 234,
+      "ties": 663,
+      "win_share": 0.3168067226890756,
       "price_index": 100.0
     },
     {
@@ -82,25 +82,25 @@
       "name": "屈臣氏",
       "rows": 541,
       "products": 541,
-      "promos": 110,
-      "promo_share": 0.2033271719038817,
+      "promos": 111,
+      "promo_share": 0.20517560073937152,
       "contests": 528,
-      "wins": 56,
-      "ties": 168,
-      "win_share": 0.26515151515151514,
+      "wins": 57,
+      "ties": 167,
+      "win_share": 0.26609848484848486,
       "price_index": 100.0
     },
     {
       "code": "MANNINGS",
       "name": "萬寧",
-      "rows": 380,
-      "products": 380,
-      "promos": 67,
-      "promo_share": 0.1763157894736842,
-      "contests": 367,
+      "rows": 381,
+      "products": 381,
+      "promos": 70,
+      "promo_share": 0.1837270341207349,
+      "contests": 368,
       "wins": 16,
-      "ties": 118,
-      "win_share": 0.20435967302452315,
+      "ties": 119,
+      "win_share": 0.20516304347826086,
       "price_index": 100.0
     },
     {
@@ -121,13 +121,13 @@
       "name": "Market Place",
       "rows": 1619,
       "products": 1619,
-      "promos": 601,
-      "promo_share": 0.3712168004941322,
+      "promos": 591,
+      "promo_share": 0.3650401482396541,
       "contests": 1617,
       "wins": 11,
-      "ties": 451,
-      "win_share": 0.14625850340136054,
-      "price_index": 100.43668122270743
+      "ties": 450,
+      "win_share": 0.14594928880643165,
+      "price_index": 100.4739336492891
     }
   ],
   "store_names": {
@@ -148,9 +148,9 @@
       "b_code": "WELLCOME",
       "b": "惠康",
       "common": 1394,
-      "a_wins": 470,
-      "b_wins": 361,
-      "ties": 563,
+      "a_wins": 468,
+      "b_wins": 362,
+      "ties": 564,
       "median_diff_pct": 0.0,
       "categories": [
         {
@@ -189,23 +189,23 @@
           "cat": "糖果 / 餅乾 / 小食",
           "n": 152,
           "a_wins": 62,
-          "b_wins": 31,
-          "ties": 59,
+          "b_wins": 30,
+          "ties": 60,
           "median_diff_pct": 0.0
         },
         {
           "cat": "飲品",
           "n": 128,
-          "a_wins": 30,
-          "b_wins": 55,
+          "a_wins": 29,
+          "b_wins": 56,
           "ties": 43,
           "median_diff_pct": 0.0
         },
         {
           "cat": "米 / 食油 / 罐頭 / 蔬果 / 肉類",
           "n": 111,
-          "a_wins": 38,
-          "b_wins": 27,
+          "a_wins": 37,
+          "b_wins": 28,
           "ties": 46,
           "median_diff_pct": 0.0
         },
@@ -240,16 +240,16 @@
       "a": "萬寧",
       "b_code": "WATSONS",
       "b": "屈臣氏",
-      "common": 322,
-      "a_wins": 49,
+      "common": 323,
+      "a_wins": 50,
       "b_wins": 28,
       "ties": 245,
       "median_diff_pct": 0.0,
       "categories": [
         {
           "cat": "個人護理",
-          "n": 215,
-          "a_wins": 35,
+          "n": 216,
+          "a_wins": 36,
           "b_wins": 23,
           "ties": 157,
           "median_diff_pct": 0.0
@@ -290,9 +290,9 @@
       "promos": 0,
       "promo_share": 0.0,
       "contests": 150,
-      "wins": 120,
-      "ties": 4,
-      "win_share": 0.8133333333333334,
+      "wins": 119,
+      "ties": 5,
+      "win_share": 0.81,
       "price_index": 83.95465128585036
     },
     {
@@ -350,14 +350,14 @@
     {
       "code": "MANNINGS",
       "name": "萬寧",
-      "rows": 249,
-      "products": 249,
-      "promos": 40,
-      "promo_share": 0.1606425702811245,
-      "contests": 237,
+      "rows": 250,
+      "products": 250,
+      "promos": 41,
+      "promo_share": 0.164,
+      "contests": 238,
       "wins": 10,
-      "ties": 84,
-      "win_share": 0.21940928270042195,
+      "ties": 85,
+      "win_share": 0.22058823529411764,
       "price_index": 100.0
     },
     {
@@ -384,7 +384,7 @@
       "wins": 0,
       "ties": 24,
       "win_share": 0.06217616580310881,
-      "price_index": 100.25706940874038
+      "price_index": 100.26385224274408
     },
     {
       "code": "DCHFOOD",
@@ -414,12 +414,12 @@
       "AEON": "AEON"
     },
     "totals": {
-      "PARKNSHOP": 426.4,
-      "WELLCOME": 415.3,
-      "JASONS": 425.8,
-      "AEON": 409.2
+      "PARKNSHOP": 424.4,
+      "WELLCOME": 416.2,
+      "JASONS": 427.3,
+      "AEON": 405.2
     },
-    "split_total": 381.5,
+    "split_total": 380.4,
     "items": [
       {
         "id": "P000000827",
@@ -818,15 +818,15 @@
         }
       },
       {
-        "id": "P000000694",
-        "brand": "大排檔",
-        "name": "原味奶茶3合1 - 17克 x 10",
+        "id": "P000000253",
+        "brand": "車仔",
+        "name": "香片茶包 25包 45克",
         "cat1": "飲品",
         "prices": {
-          "PARKNSHOP": 18.9,
-          "WELLCOME": 15.0,
-          "JASONS": 15.0,
-          "AEON": 17.9
+          "PARKNSHOP": 16.9,
+          "WELLCOME": 15.9,
+          "JASONS": 16.5,
+          "AEON": 13.9
         },
         "store_names": {
           "PARKNSHOP": "百佳",
@@ -1238,7 +1238,7 @@
   ],
   "indexes": {
     "history_start": "2026-12-16",
-    "history_days": 6,
+    "history_days": 7,
     "discount88": {
       "needed_days": 28,
       "ready": false,
