@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2026-12-25",
-  "generated_at_hkt": "2026-12-25T17:09:38+08:00",
+  "observed_date": "2026-12-26",
+  "generated_at_hkt": "2026-12-26T13:15:17+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2026-12-25.csv",
-  "sha256": "6dcdf795eb54e1fad8a4d1284b5f0bc62bc4ad201999479b5069ec02c00575a0",
-  "rows": 7869,
-  "products": 2770,
+  "source_file": "2026-12-26.csv",
+  "sha256": "7b3a24016f58d6f0ada5d05f5000fe074ae3c1fbe418ea93c5e20e4007199ed9",
+  "rows": 7868,
+  "products": 2768,
   "comparable_products": 2038,
-  "promo_rows": 2323,
+  "promo_rows": 2317,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "categories": [
     {
@@ -10023,7 +10023,7 @@
       "title": "零食餅乾",
       "group": "食品飲品",
       "path": "/category/snacks/",
-      "rows": 759,
+      "rows": 760,
       "products": 300,
       "comparable": 210,
       "median_spread_pct": 13.7,
@@ -10071,15 +10071,15 @@
         {
           "code": "MANNINGS",
           "name": "萬寧",
-          "rows": 10,
-          "products": 10,
+          "rows": 11,
+          "products": 11,
           "promos": 3,
-          "promo_share": 0.3,
-          "contests": 10,
+          "promo_share": 0.2727272727272727,
+          "contests": 11,
           "wins": 5,
-          "ties": 4,
-          "win_share": 0.7,
-          "price_index": 94.4084084084084
+          "ties": 5,
+          "win_share": 0.6818181818181818,
+          "price_index": 94.28571428571428
         },
         {
           "code": "DCHFOOD",
@@ -10128,9 +10128,9 @@
           "promos": 1,
           "promo_share": 0.058823529411764705,
           "contests": 17,
-          "wins": 4,
-          "ties": 5,
-          "win_share": 0.38235294117647056,
+          "wins": 3,
+          "ties": 6,
+          "win_share": 0.35294117647058826,
           "price_index": 100.0
         },
         {
@@ -10148,69 +10148,69 @@
         }
       ],
       "representative": {
-        "id": "P000000991",
+        "id": "P000001003",
         "brand": "費列羅",
-        "name": "Rocher 金莎朱古力 T24 (24粒裝) 金鑽禮盒 300克",
+        "name": "Rocher 金莎朱古力 T30 (30粒裝) 禮盒 375克",
         "category_slug": "snacks",
         "category_title": "零食餅乾",
         "stores_count": 7,
         "top3": [
           {
             "rank": 1,
+            "store_code": "WATSONS",
+            "store": "屈臣氏",
+            "price": 115.5,
+            "unit_price": 30.8,
+            "unit_label": "每100克",
+            "unit_pending": false,
+            "diff_pct_vs_cheapest": 0.0,
+            "is_cheapest": true,
+            "promo": null,
+            "effective_price": null,
+            "effective_pending": false
+          },
+          {
+            "rank": 1,
+            "store_code": "MANNINGS",
+            "store": "萬寧",
+            "price": 115.5,
+            "unit_price": 30.8,
+            "unit_label": "每100克",
+            "unit_pending": false,
+            "diff_pct_vs_cheapest": 0.0,
+            "is_cheapest": true,
+            "promo": null,
+            "effective_price": null,
+            "effective_pending": false
+          },
+          {
+            "rank": 3,
             "store_code": "PARKNSHOP",
             "store": "百佳",
-            "price": 115.5,
-            "unit_price": 38.5,
+            "price": 122.5,
+            "unit_price": 32.67,
             "unit_label": "每100克",
             "unit_pending": false,
-            "diff_pct_vs_cheapest": 0.0,
-            "is_cheapest": true,
-            "promo": null,
-            "effective_price": null,
-            "effective_pending": false
-          },
-          {
-            "rank": 1,
-            "store_code": "WELLCOME",
-            "store": "惠康",
-            "price": 115.5,
-            "unit_price": 38.5,
-            "unit_label": "每100克",
-            "unit_pending": false,
-            "diff_pct_vs_cheapest": 0.0,
-            "is_cheapest": true,
-            "promo": null,
-            "effective_price": null,
-            "effective_pending": false
-          },
-          {
-            "rank": 1,
-            "store_code": "JASONS",
-            "store": "Market Place",
-            "price": 115.5,
-            "unit_price": 38.5,
-            "unit_label": "每100克",
-            "unit_pending": false,
-            "diff_pct_vs_cheapest": 0.0,
-            "is_cheapest": true,
+            "diff_pct_vs_cheapest": 6.1,
+            "is_cheapest": false,
             "promo": null,
             "effective_price": null,
             "effective_pending": false
           }
         ],
         "tied_cutoff_stores": [
-          "AEON",
-          "屈臣氏",
-          "萬寧"
+          "惠康",
+          "Market Place",
+          "AEON"
         ],
         "all_store_prices": {
-          "PARKNSHOP": 115.5,
-          "WELLCOME": 115.5,
-          "JASONS": 115.5,
-          "AEON": 115.5,
           "WATSONS": 115.5,
           "MANNINGS": 115.5,
-          "LUNGFUNG": 128.0
+          "PARKNSHOP": 122.5,
+          "WELLCOME": 122.5,
+          "JASONS": 122.5,
+          "AEON": 122.5,
+          "LUNGFUNG": 138.0
         }
       },
       "items": [
@@ -10255,6 +10255,72 @@
           "all_store_prices": {
             "WELLCOME": 25.0,
             "JASONS": 25.0
+          }
+        },
+        {
+          "id": "P000001003",
+          "brand": "費列羅",
+          "name": "Rocher 金莎朱古力 T30 (30粒裝) 禮盒 375克",
+          "category_slug": "snacks",
+          "category_title": "零食餅乾",
+          "stores_count": 7,
+          "top3": [
+            {
+              "rank": 1,
+              "store_code": "WATSONS",
+              "store": "屈臣氏",
+              "price": 115.5,
+              "unit_price": 30.8,
+              "unit_label": "每100克",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 1,
+              "store_code": "MANNINGS",
+              "store": "萬寧",
+              "price": 115.5,
+              "unit_price": 30.8,
+              "unit_label": "每100克",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 0.0,
+              "is_cheapest": true,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            },
+            {
+              "rank": 3,
+              "store_code": "PARKNSHOP",
+              "store": "百佳",
+              "price": 122.5,
+              "unit_price": 32.67,
+              "unit_label": "每100克",
+              "unit_pending": false,
+              "diff_pct_vs_cheapest": 6.1,
+              "is_cheapest": false,
+              "promo": null,
+              "effective_price": null,
+              "effective_pending": false
+            }
+          ],
+          "tied_cutoff_stores": [
+            "惠康",
+            "Market Place",
+            "AEON"
+          ],
+          "all_store_prices": {
+            "WATSONS": 115.5,
+            "MANNINGS": 115.5,
+            "PARKNSHOP": 122.5,
+            "WELLCOME": 122.5,
+            "JASONS": 122.5,
+            "AEON": 122.5,
+            "LUNGFUNG": 138.0
           }
         },
         {
@@ -10321,70 +10387,6 @@
             "WATSONS": 115.5,
             "MANNINGS": 115.5,
             "LUNGFUNG": 128.0
-          }
-        },
-        {
-          "id": "P000001003",
-          "brand": "費列羅",
-          "name": "Rocher 金莎朱古力 T30 (30粒裝) 禮盒 375克",
-          "category_slug": "snacks",
-          "category_title": "零食餅乾",
-          "stores_count": 6,
-          "top3": [
-            {
-              "rank": 1,
-              "store_code": "WATSONS",
-              "store": "屈臣氏",
-              "price": 115.5,
-              "unit_price": 30.8,
-              "unit_label": "每100克",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 0.0,
-              "is_cheapest": true,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            },
-            {
-              "rank": 2,
-              "store_code": "PARKNSHOP",
-              "store": "百佳",
-              "price": 122.5,
-              "unit_price": 32.67,
-              "unit_label": "每100克",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 6.1,
-              "is_cheapest": false,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            },
-            {
-              "rank": 2,
-              "store_code": "WELLCOME",
-              "store": "惠康",
-              "price": 122.5,
-              "unit_price": 32.67,
-              "unit_label": "每100克",
-              "unit_pending": false,
-              "diff_pct_vs_cheapest": 6.1,
-              "is_cheapest": false,
-              "promo": null,
-              "effective_price": null,
-              "effective_pending": false
-            }
-          ],
-          "tied_cutoff_stores": [
-            "Market Place",
-            "AEON"
-          ],
-          "all_store_prices": {
-            "WATSONS": 115.5,
-            "PARKNSHOP": 122.5,
-            "WELLCOME": 122.5,
-            "JASONS": 122.5,
-            "AEON": 122.5,
-            "LUNGFUNG": 138.0
           }
         },
         {
@@ -22938,6 +22940,72 @@
       }
     },
     {
+      "id": "P000001003",
+      "brand": "費列羅",
+      "name": "Rocher 金莎朱古力 T30 (30粒裝) 禮盒 375克",
+      "category_slug": "snacks",
+      "category_title": "零食餅乾",
+      "stores_count": 7,
+      "top3": [
+        {
+          "rank": 1,
+          "store_code": "WATSONS",
+          "store": "屈臣氏",
+          "price": 115.5,
+          "unit_price": 30.8,
+          "unit_label": "每100克",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 1,
+          "store_code": "MANNINGS",
+          "store": "萬寧",
+          "price": 115.5,
+          "unit_price": 30.8,
+          "unit_label": "每100克",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 0.0,
+          "is_cheapest": true,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        },
+        {
+          "rank": 3,
+          "store_code": "PARKNSHOP",
+          "store": "百佳",
+          "price": 122.5,
+          "unit_price": 32.67,
+          "unit_label": "每100克",
+          "unit_pending": false,
+          "diff_pct_vs_cheapest": 6.1,
+          "is_cheapest": false,
+          "promo": null,
+          "effective_price": null,
+          "effective_pending": false
+        }
+      ],
+      "tied_cutoff_stores": [
+        "惠康",
+        "Market Place",
+        "AEON"
+      ],
+      "all_store_prices": {
+        "WATSONS": 115.5,
+        "MANNINGS": 115.5,
+        "PARKNSHOP": 122.5,
+        "WELLCOME": 122.5,
+        "JASONS": 122.5,
+        "AEON": 122.5,
+        "LUNGFUNG": 138.0
+      }
+    },
+    {
       "id": "P000000991",
       "brand": "費列羅",
       "name": "Rocher 金莎朱古力 T24 (24粒裝) 金鑽禮盒 300克",
@@ -23001,70 +23069,6 @@
         "WATSONS": 115.5,
         "MANNINGS": 115.5,
         "LUNGFUNG": 128.0
-      }
-    },
-    {
-      "id": "P000001003",
-      "brand": "費列羅",
-      "name": "Rocher 金莎朱古力 T30 (30粒裝) 禮盒 375克",
-      "category_slug": "snacks",
-      "category_title": "零食餅乾",
-      "stores_count": 6,
-      "top3": [
-        {
-          "rank": 1,
-          "store_code": "WATSONS",
-          "store": "屈臣氏",
-          "price": 115.5,
-          "unit_price": 30.8,
-          "unit_label": "每100克",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 0.0,
-          "is_cheapest": true,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        },
-        {
-          "rank": 2,
-          "store_code": "PARKNSHOP",
-          "store": "百佳",
-          "price": 122.5,
-          "unit_price": 32.67,
-          "unit_label": "每100克",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 6.1,
-          "is_cheapest": false,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        },
-        {
-          "rank": 2,
-          "store_code": "WELLCOME",
-          "store": "惠康",
-          "price": 122.5,
-          "unit_price": 32.67,
-          "unit_label": "每100克",
-          "unit_pending": false,
-          "diff_pct_vs_cheapest": 6.1,
-          "is_cheapest": false,
-          "promo": null,
-          "effective_price": null,
-          "effective_pending": false
-        }
-      ],
-      "tied_cutoff_stores": [
-        "Market Place",
-        "AEON"
-      ],
-      "all_store_prices": {
-        "WATSONS": 115.5,
-        "PARKNSHOP": 122.5,
-        "WELLCOME": 122.5,
-        "JASONS": 122.5,
-        "AEON": 122.5,
-        "LUNGFUNG": 138.0
       }
     },
     {

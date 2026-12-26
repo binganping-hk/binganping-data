@@ -48,5 +48,10 @@
     "observed_date": "2026-12-25",
     "file": "2026-12-25.csv",
     "sha256": "6dcdf795eb54e1fad8a4d1284b5f0bc62bc4ad201999479b5069ec02c00575a0"
+  },
+  {
+    "observed_date": "2026-12-26",
+    "file": "2026-12-26.csv",
+    "sha256": "7b3a24016f58d6f0ada5d05f5000fe074ae3c1fbe418ea93c5e20e4007199ed9"
   }
 ]
