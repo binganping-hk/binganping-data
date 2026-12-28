@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2026-12-27",
-  "generated_at_hkt": "2026-12-27T17:06:24+08:00",
+  "observed_date": "2026-12-28",
+  "generated_at_hkt": "2026-12-28T13:36:16+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2026-12-27.csv",
-  "sha256": "d3d2d7b67358f4abb4305d2bf95a62d4e6ccfa185da4799ae25e58526da363ef",
-  "rows": 7867,
+  "source_file": "2026-12-28.csv",
+  "sha256": "5c916aec284581f6898b70060dc42e197bc91a60ccac88245ab12b772c568a74",
+  "rows": 7868,
   "products": 2768,
   "comparable_products": 2038,
-  "promo_rows": 2297,
+  "promo_rows": 2330,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "stores": [
     {
@@ -30,12 +30,12 @@
       "name": "AEON",
       "rows": 825,
       "products": 825,
-      "promos": 196,
-      "promo_share": 0.23757575757575758,
+      "promos": 212,
+      "promo_share": 0.25696969696969696,
       "contests": 767,
-      "wins": 327,
+      "wins": 329,
       "ties": 137,
-      "win_share": 0.515645371577575,
+      "win_share": 0.5182529335071708,
       "price_index": 99.44444444444443
     },
     {
@@ -46,9 +46,9 @@
       "promos": 828,
       "promo_share": 0.3872778297474275,
       "contests": 1575,
-      "wins": 292,
+      "wins": 290,
       "ties": 388,
-      "win_share": 0.30857142857142855,
+      "win_share": 0.3073015873015873,
       "price_index": 100.0
     },
     {
@@ -56,12 +56,12 @@
       "name": "惠康",
       "rows": 1842,
       "products": 1842,
-      "promos": 599,
-      "promo_share": 0.3251900108577633,
+      "promos": 607,
+      "promo_share": 0.3295331161780673,
       "contests": 1789,
-      "wins": 257,
-      "ties": 634,
-      "win_share": 0.3208496366685299,
+      "wins": 258,
+      "ties": 633,
+      "win_share": 0.32112912241475683,
       "price_index": 100.0
     },
     {
@@ -80,14 +80,14 @@
     {
       "code": "MANNINGS",
       "name": "萬寧",
-      "rows": 380,
-      "products": 380,
+      "rows": 381,
+      "products": 381,
       "promos": 45,
-      "promo_share": 0.11842105263157894,
-      "contests": 366,
+      "promo_share": 0.11811023622047244,
+      "contests": 367,
       "wins": 15,
-      "ties": 120,
-      "win_share": 0.20491803278688525,
+      "ties": 121,
+      "win_share": 0.20572207084468666,
       "price_index": 100.0
     },
     {
@@ -108,8 +108,8 @@
       "name": "莎莎",
       "rows": 81,
       "products": 81,
-      "promos": 1,
-      "promo_share": 0.012345679012345678,
+      "promos": 2,
+      "promo_share": 0.024691358024691357,
       "contests": 78,
       "wins": 23,
       "ties": 12,
@@ -121,13 +121,13 @@
       "name": "Market Place",
       "rows": 1625,
       "products": 1625,
-      "promos": 529,
-      "promo_share": 0.32553846153846155,
+      "promos": 537,
+      "promo_share": 0.3304615384615385,
       "contests": 1623,
       "wins": 13,
-      "ties": 428,
-      "win_share": 0.1398644485520641,
-      "price_index": 100.9009009009009
+      "ties": 427,
+      "win_share": 0.13955637707948243,
+      "price_index": 100.84033613445378
     }
   ],
   "store_names": {
@@ -148,16 +148,16 @@
       "b_code": "WELLCOME",
       "b": "惠康",
       "common": 1393,
-      "a_wins": 476,
-      "b_wins": 383,
-      "ties": 534,
+      "a_wins": 471,
+      "b_wins": 385,
+      "ties": 537,
       "median_diff_pct": 0.0,
       "categories": [
         {
           "cat": "粉麵 / 煮食用料 / 冷凍加工食品",
           "n": 223,
-          "a_wins": 81,
-          "b_wins": 88,
+          "a_wins": 79,
+          "b_wins": 90,
           "ties": 54,
           "median_diff_pct": 0.0
         },
@@ -196,9 +196,9 @@
         {
           "cat": "飲品",
           "n": 128,
-          "a_wins": 34,
+          "a_wins": 31,
           "b_wins": 59,
-          "ties": 35,
+          "ties": 38,
           "median_diff_pct": 0.0
         },
         {
@@ -240,18 +240,18 @@
       "a": "萬寧",
       "b_code": "WATSONS",
       "b": "屈臣氏",
-      "common": 323,
+      "common": 324,
       "a_wins": 47,
       "b_wins": 29,
-      "ties": 247,
+      "ties": 248,
       "median_diff_pct": 0.0,
       "categories": [
         {
           "cat": "個人護理",
-          "n": 215,
+          "n": 216,
           "a_wins": 34,
           "b_wins": 26,
-          "ties": 155,
+          "ties": 156,
           "median_diff_pct": 0.0
         },
         {
@@ -350,14 +350,14 @@
     {
       "code": "MANNINGS",
       "name": "萬寧",
-      "rows": 249,
-      "products": 249,
+      "rows": 250,
+      "products": 250,
       "promos": 32,
-      "promo_share": 0.1285140562248996,
-      "contests": 237,
+      "promo_share": 0.128,
+      "contests": 238,
       "wins": 8,
-      "ties": 84,
-      "win_share": 0.2109704641350211,
+      "ties": 85,
+      "win_share": 0.21218487394957983,
       "price_index": 100.0
     },
     {
@@ -378,8 +378,8 @@
       "name": "莎莎",
       "rows": 79,
       "products": 79,
-      "promos": 1,
-      "promo_share": 0.012658227848101266,
+      "promos": 2,
+      "promo_share": 0.02531645569620253,
       "contests": 76,
       "wins": 21,
       "ties": 12,
@@ -1233,7 +1233,7 @@
   ],
   "indexes": {
     "history_start": "2026-12-16",
-    "history_days": 12,
+    "history_days": 13,
     "discount88": {
       "needed_days": 28,
       "ready": false,
