@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2026-12-28",
-  "generated_at_hkt": "2026-12-28T17:30:22+08:00",
+  "observed_date": "2026-12-29",
+  "generated_at_hkt": "2026-12-29T14:07:25+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2026-12-28.csv",
-  "sha256": "5c916aec284581f6898b70060dc42e197bc91a60ccac88245ab12b772c568a74",
-  "rows": 7868,
-  "products": 2768,
-  "comparable_products": 2038,
-  "promo_rows": 2330,
+  "source_file": "2026-12-29.csv",
+  "sha256": "ea714566173588f03f5fc292fdecf04eb99886c7ce5df9c1a79dc630e88c4ad7",
+  "rows": 7867,
+  "products": 2767,
+  "comparable_products": 2037,
+  "promo_rows": 2340,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "stores": [
     {
@@ -20,61 +20,61 @@
       "promos": 0,
       "promo_share": 0.0,
       "contests": 255,
-      "wins": 217,
-      "ties": 5,
-      "win_share": 0.8607843137254902,
-      "price_index": 83.81839348079161
+      "wins": 219,
+      "ties": 6,
+      "win_share": 0.8705882352941177,
+      "price_index": 83.79888268156425
     },
     {
       "code": "AEON",
       "name": "AEON",
       "rows": 825,
       "products": 825,
-      "promos": 212,
-      "promo_share": 0.25696969696969696,
-      "contests": 767,
-      "wins": 329,
+      "promos": 235,
+      "promo_share": 0.28484848484848485,
+      "contests": 766,
+      "wins": 332,
       "ties": 137,
-      "win_share": 0.5182529335071708,
-      "price_index": 99.44444444444443
+      "win_share": 0.5228459530026109,
+      "price_index": 99.41176470588235
     },
     {
       "code": "PARKNSHOP",
       "name": "百佳",
-      "rows": 2138,
-      "products": 2138,
+      "rows": 2136,
+      "products": 2136,
       "promos": 828,
-      "promo_share": 0.3872778297474275,
-      "contests": 1575,
-      "wins": 290,
-      "ties": 388,
-      "win_share": 0.3073015873015873,
+      "promo_share": 0.38764044943820225,
+      "contests": 1574,
+      "wins": 288,
+      "ties": 387,
+      "win_share": 0.3059085133418043,
       "price_index": 100.0
     },
     {
       "code": "WELLCOME",
       "name": "惠康",
-      "rows": 1842,
-      "products": 1842,
-      "promos": 607,
-      "promo_share": 0.3295331161780673,
-      "contests": 1789,
+      "rows": 1841,
+      "products": 1841,
+      "promos": 600,
+      "promo_share": 0.32590983161325365,
+      "contests": 1788,
       "wins": 258,
-      "ties": 633,
-      "win_share": 0.32112912241475683,
+      "ties": 632,
+      "win_share": 0.32102908277404923,
       "price_index": 100.0
     },
     {
       "code": "WATSONS",
       "name": "屈臣氏",
-      "rows": 543,
-      "products": 543,
+      "rows": 545,
+      "products": 545,
       "promos": 92,
-      "promo_share": 0.1694290976058932,
-      "contests": 529,
-      "wins": 59,
+      "promo_share": 0.1688073394495413,
+      "contests": 531,
+      "wins": 58,
       "ties": 168,
-      "win_share": 0.27032136105860116,
+      "win_share": 0.2674199623352166,
       "price_index": 100.0
     },
     {
@@ -95,8 +95,8 @@
       "name": "大昌食品",
       "rows": 162,
       "products": 162,
-      "promos": 7,
-      "promo_share": 0.043209876543209874,
+      "promos": 8,
+      "promo_share": 0.04938271604938271,
       "contests": 155,
       "wins": 52,
       "ties": 12,
@@ -111,9 +111,9 @@
       "promos": 2,
       "promo_share": 0.024691358024691357,
       "contests": 78,
-      "wins": 23,
-      "ties": 12,
-      "win_share": 0.3717948717948718,
+      "wins": 20,
+      "ties": 13,
+      "win_share": 0.33974358974358976,
       "price_index": 100.0
     },
     {
@@ -121,13 +121,13 @@
       "name": "Market Place",
       "rows": 1625,
       "products": 1625,
-      "promos": 537,
-      "promo_share": 0.3304615384615385,
+      "promos": 530,
+      "promo_share": 0.3261538461538461,
       "contests": 1623,
       "wins": 13,
-      "ties": 427,
-      "win_share": 0.13955637707948243,
-      "price_index": 100.84033613445378
+      "ties": 428,
+      "win_share": 0.1398644485520641,
+      "price_index": 100.7751937984496
     }
   ],
   "store_names": {
@@ -147,10 +147,10 @@
       "a": "百佳",
       "b_code": "WELLCOME",
       "b": "惠康",
-      "common": 1393,
+      "common": 1392,
       "a_wins": 471,
       "b_wins": 385,
-      "ties": 537,
+      "ties": 536,
       "median_diff_pct": 0.0,
       "categories": [
         {
@@ -187,10 +187,10 @@
         },
         {
           "cat": "糖果 / 餅乾 / 小食",
-          "n": 155,
+          "n": 154,
           "a_wins": 79,
           "b_wins": 28,
-          "ties": 48,
+          "ties": 47,
           "median_diff_pct": -0.6
         },
         {
@@ -290,10 +290,10 @@
       "promos": 0,
       "promo_share": 0.0,
       "contests": 150,
-      "wins": 122,
-      "ties": 4,
-      "win_share": 0.8266666666666667,
-      "price_index": 81.18875930490661
+      "wins": 123,
+      "ties": 5,
+      "win_share": 0.8366666666666667,
+      "price_index": 81.02930941656928
     },
     {
       "code": "PARKNSHOP",
@@ -303,9 +303,9 @@
       "promos": 39,
       "promo_share": 0.14391143911439114,
       "contests": 260,
-      "wins": 10,
+      "wins": 11,
       "ties": 75,
-      "win_share": 0.18269230769230768,
+      "win_share": 0.18653846153846154,
       "price_index": 100.0
     },
     {
@@ -326,8 +326,8 @@
       "name": "AEON",
       "rows": 101,
       "products": 101,
-      "promos": 12,
-      "promo_share": 0.1188118811881188,
+      "promos": 14,
+      "promo_share": 0.13861386138613863,
       "contests": 89,
       "wins": 20,
       "ties": 27,
@@ -337,14 +337,14 @@
     {
       "code": "WATSONS",
       "name": "屈臣氏",
-      "rows": 296,
-      "products": 296,
+      "rows": 297,
+      "products": 297,
       "promos": 35,
-      "promo_share": 0.11824324324324324,
-      "contests": 285,
-      "wins": 19,
+      "promo_share": 0.11784511784511785,
+      "contests": 286,
+      "wins": 18,
       "ties": 98,
-      "win_share": 0.23859649122807017,
+      "win_share": 0.23426573426573427,
       "price_index": 100.0
     },
     {
@@ -381,9 +381,9 @@
       "promos": 2,
       "promo_share": 0.02531645569620253,
       "contests": 76,
-      "wins": 21,
-      "ties": 12,
-      "win_share": 0.35526315789473684,
+      "wins": 19,
+      "ties": 13,
+      "win_share": 0.3355263157894737,
       "price_index": 100.0
     },
     {
@@ -397,7 +397,7 @@
       "wins": 0,
       "ties": 24,
       "win_share": 0.06282722513089005,
-      "price_index": 100.25706940874038
+      "price_index": 100.24449877750612
     }
   ],
   "basket24": {
@@ -414,12 +414,12 @@
       "AEON": "AEON"
     },
     "totals": {
-      "PARKNSHOP": 422.9,
-      "WELLCOME": 417.7,
-      "JASONS": 431.7,
-      "AEON": 411.3
+      "PARKNSHOP": 423.9,
+      "WELLCOME": 419.2,
+      "JASONS": 433.2,
+      "AEON": 402.9
     },
-    "split_total": 391.1,
+    "split_total": 383.6,
     "items": [
       {
         "id": "P000000827",
@@ -494,24 +494,6 @@
         }
       },
       {
-        "id": "P000001941",
-        "brand": "童星",
-        "name": "點心麵 - 雞肉味 45克",
-        "cat1": "糖果 / 餅乾 / 小食",
-        "prices": {
-          "PARKNSHOP": 7.0,
-          "WELLCOME": 6.0,
-          "JASONS": 6.5,
-          "AEON": 4.5
-        },
-        "store_names": {
-          "PARKNSHOP": "百佳",
-          "WELLCOME": "惠康",
-          "JASONS": "Market Place",
-          "AEON": "AEON"
-        }
-      },
-      {
         "id": "P000003131",
         "brand": "至尊",
         "name": "燒汁吞拿魚伴車打芝士 85克",
@@ -521,6 +503,24 @@
           "WELLCOME": 10.0,
           "JASONS": 10.0,
           "AEON": 10.0
+        },
+        "store_names": {
+          "PARKNSHOP": "百佳",
+          "WELLCOME": "惠康",
+          "JASONS": "Market Place",
+          "AEON": "AEON"
+        }
+      },
+      {
+        "id": "P000001941",
+        "brand": "童星",
+        "name": "點心麵 - 雞肉味 45克",
+        "cat1": "糖果 / 餅乾 / 小食",
+        "prices": {
+          "PARKNSHOP": 7.0,
+          "WELLCOME": 6.0,
+          "JASONS": 6.5,
+          "AEON": 4.5
         },
         "store_names": {
           "PARKNSHOP": "百佳",
@@ -674,24 +674,6 @@
         }
       },
       {
-        "id": "P000003349",
-        "brand": "Be-Kind",
-        "name": "海鹽楓糖核桃堅果棒 35克",
-        "cat1": "糖果 / 餅乾 / 小食",
-        "prices": {
-          "PARKNSHOP": 15.0,
-          "WELLCOME": 15.0,
-          "JASONS": 15.5,
-          "AEON": 15.9
-        },
-        "store_names": {
-          "PARKNSHOP": "百佳",
-          "WELLCOME": "惠康",
-          "JASONS": "Market Place",
-          "AEON": "AEON"
-        }
-      },
-      {
         "id": "P000005351",
         "brand": "金紡",
         "name": "濃縮衣物柔順劑 (親親BB) 880毫升",
@@ -701,6 +683,24 @@
           "WELLCOME": 23.0,
           "JASONS": 23.0,
           "AEON": 22.9
+        },
+        "store_names": {
+          "PARKNSHOP": "百佳",
+          "WELLCOME": "惠康",
+          "JASONS": "Market Place",
+          "AEON": "AEON"
+        }
+      },
+      {
+        "id": "P000000283",
+        "brand": "卡樂B",
+        "name": "番茄味薯片 55克",
+        "cat1": "糖果 / 餅乾 / 小食",
+        "prices": {
+          "PARKNSHOP": 16.0,
+          "WELLCOME": 16.5,
+          "JASONS": 17.0,
+          "AEON": 11.5
         },
         "store_names": {
           "PARKNSHOP": "百佳",
@@ -790,7 +790,7 @@
           "PARKNSHOP": 20.0,
           "WELLCOME": 20.0,
           "JASONS": 20.0,
-          "AEON": 15.9
+          "AEON": 11.9
         },
         "store_names": {
           "PARKNSHOP": "百佳",
@@ -1233,7 +1233,7 @@
   ],
   "indexes": {
     "history_start": "2026-12-16",
-    "history_days": 13,
+    "history_days": 14,
     "discount88": {
       "needed_days": 28,
       "ready": false,
