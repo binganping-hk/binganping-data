@@ -1,0 +1,24 @@
+[
+  {
+    "shop": "PARKNSHOP",
+    "shop_name": "百佳",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "threshold_hkd": 150,
+    "channel": "store",
+    "terms": "門市單一消費滿$150全單88折",
+    "source_url": "https://www.etnet.com.hk/www/tc/lifestyle/422100/%E7%99%BE%E4%BD%B388%E6%8A%98%EF%BD%9C1%E6%9C%881%E6%97%A5%E8%B2%B7%E6%BB%BF%24150%E5%8D%B3%E4%BA%AB88%E6%8A%98%EF%BC%8C%E4%BB%A5Alipay+HK%E4%BB%98%E6%AC%BE%E5%86%8D%E4%BA%AB%E6%8A%98%E4%B8%8A%E6%8A%98%EF%BC%8C%E9%9B%99%E9%87%8D%E5%84%AA%E6%83%A0%E4%BD%8E%E8%87%B38%E6%8A%98%EF%BC%8C",
+    "verified_date": "2027-01-01"
+  },
+  {
+    "shop": "WELLCOME",
+    "shop_name": "惠康",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "threshold_hkd": 888,
+    "channel": "online",
+    "terms": "網店買滿$888全單88折",
+    "source_url": "https://www.businesstimes.com.hk/articles/368828/2027%e5%b9%b4%e5%85%83%e6%97%a6%e6%99%82%e6%9c%9f%e5%84%aa%e6%83%a0-%e5%90%88%e9%9b%86-%e7%99%be%e4%bd%b3-%e5%8f%8c%e5%92%8c-%e9%ba%a5%e7%95%b6%e5%8b%9e/",
+    "verified_date": "2027-01-01"
+  }
+]
