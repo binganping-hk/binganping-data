@@ -19,6 +19,7 @@ STORES = {
     "WELLCOME": "惠康",
     "JASONS": "Market Place",
     "AEON": "AEON",
+    "CITYSUPER": "city'super",
     "WATSONS": "屈臣氏",
     "MANNINGS": "萬寧",
     "LUNGFUNG": "龍豐",

@@ -22,7 +22,7 @@ import json
 import sys
 import urllib.request
 from collections import Counter
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -206,6 +206,43 @@ def history_days():
                   if len(p.stem) == 10 and p.stem[4] == "-")
 
 
+def discount88_events(reference_date):
+    """讀 data/discount88-events.json（雷達核實後寫入），分今日/未來/過去30日。
+
+    冇檔/壞檔/壞條目一律跳過，唔好令每日ETL崩。過期事件唔入 today。
+    """
+    empty = {"today": [], "upcoming": [], "recent_past": []}
+    path = DATA_DIR / "discount88-events.json"
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+        ref = date.fromisoformat(reference_date)
+    except Exception:
+        return empty
+    if not isinstance(raw, list):
+        return empty
+    out = {"today": [], "upcoming": [], "recent_past": []}
+    for e in raw:
+        try:
+            start = date.fromisoformat(e["start_date"])
+            end = date.fromisoformat(e["end_date"])
+            if end < start or e.get("channel") not in ("store", "online", "both"):
+                continue
+            item = {k: e.get(k) for k in (
+                "shop", "shop_name", "start_date", "end_date", "threshold_hkd",
+                "channel", "terms", "source_url", "verified_date")}
+        except Exception:
+            continue
+        if start <= ref <= end:
+            out["today"].append(item)
+        elif start > ref:
+            out["upcoming"].append(item)
+        elif end >= ref - timedelta(days=30):
+            out["recent_past"].append(item)
+    for key in out:
+        out[key].sort(key=lambda x: (x["start_date"], x["shop"] or ""))
+    return out
+
+
 def build_outputs(rows, observed_date, source_file, sha256):
     grouped = group_products(rows)
     comparable = sum(1 for rs in grouped.values() if len(rs) >= 2)
@@ -285,6 +322,9 @@ def build_outputs(rows, observed_date, source_file, sha256):
             "items": basket_items,
         },
         "featured": featured,
+        "discount88_events": discount88_events(max(
+            observed_date,
+            datetime.now(ZoneInfo("Asia/Hong_Kong")).date().isoformat())),
         "indexes": {
             "history_start": days[0] if days else observed_date,
             "history_days": len(days),
