@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "observed_date": "2027-01-01",
-  "generated_at_hkt": "2027-01-01T17:12:56+08:00",
+  "observed_date": "2027-01-02",
+  "generated_at_hkt": "2027-01-02T13:16:10+08:00",
   "source": "消費者委員會「格價資訊通」經 DATA.GOV.HK 取得",
   "source_url": "https://online-price-watch.consumer.org.hk/opw/opendata/pricewatch_zh-Hant.csv",
-  "source_file": "2027-01-01.csv",
-  "sha256": "6afe41646b6b5ffc6e15b802957e3b23dad0ae07eecbab8223b66a52e10c8d65",
-  "rows": 7948,
-  "products": 2769,
-  "comparable_products": 2042,
-  "promo_rows": 2330,
+  "source_file": "2027-01-02.csv",
+  "sha256": "66179b43e6dbb515173d5c740349c09ef65ab20e1e9305c29740dcf2801a75b3",
+  "rows": 7942,
+  "products": 2767,
+  "comparable_products": 2041,
+  "promo_rows": 2322,
   "note": "網店價可能與門市不同，以店內標價為準；本站非消委會或零售商官方網站。",
   "stores": [
     {
@@ -20,22 +20,22 @@
       "promos": 0,
       "promo_share": 0.0,
       "contests": 255,
-      "wins": 212,
+      "wins": 211,
       "ties": 7,
-      "win_share": 0.8450980392156863,
-      "price_index": 83.45323741007195
+      "win_share": 0.8411764705882353,
+      "price_index": 83.4597875569044
     },
     {
       "code": "AEON",
       "name": "AEON",
       "rows": 825,
       "products": 825,
-      "promos": 219,
-      "promo_share": 0.26545454545454544,
+      "promos": 176,
+      "promo_share": 0.21333333333333335,
       "contests": 770,
-      "wins": 319,
-      "ties": 132,
-      "win_share": 0.5,
+      "wins": 320,
+      "ties": 133,
+      "win_share": 0.5019480519480519,
       "price_index": 99.56521739130434
     },
     {
@@ -54,14 +54,14 @@
     {
       "code": "PARKNSHOP",
       "name": "百佳",
-      "rows": 2139,
-      "products": 2139,
+      "rows": 2137,
+      "products": 2137,
       "promos": 812,
-      "promo_share": 0.3796166432912576,
-      "contests": 1578,
-      "wins": 273,
+      "promo_share": 0.3799719232569022,
+      "contests": 1577,
+      "wins": 272,
       "ties": 399,
-      "win_share": 0.2994296577946768,
+      "win_share": 0.2989854153455929,
       "price_index": 100.0
     },
     {
@@ -69,25 +69,25 @@
       "name": "惠康",
       "rows": 1828,
       "products": 1828,
-      "promos": 628,
-      "promo_share": 0.3435448577680525,
+      "promos": 649,
+      "promo_share": 0.3550328227571116,
       "contests": 1775,
-      "wins": 249,
-      "ties": 654,
-      "win_share": 0.3245070422535211,
+      "wins": 245,
+      "ties": 657,
+      "win_share": 0.32309859154929577,
       "price_index": 100.0
     },
     {
       "code": "CITYSUPER",
       "name": "city'super",
-      "rows": 105,
-      "products": 105,
+      "rows": 101,
+      "products": 101,
       "promos": 1,
-      "promo_share": 0.009523809523809525,
-      "contests": 105,
+      "promo_share": 0.009900990099009901,
+      "contests": 101,
       "wins": 10,
       "ties": 4,
-      "win_share": 0.11428571428571428,
+      "win_share": 0.1188118811881188,
       "price_index": 100.0
     },
     {
@@ -98,9 +98,9 @@
       "promos": 68,
       "promo_share": 0.12454212454212454,
       "contests": 531,
-      "wins": 57,
-      "ties": 176,
-      "win_share": 0.2730696798493409,
+      "wins": 56,
+      "ties": 177,
+      "win_share": 0.2721280602636535,
       "price_index": 100.0
     },
     {
@@ -121,12 +121,12 @@
       "name": "莎莎",
       "rows": 81,
       "products": 81,
-      "promos": 2,
-      "promo_share": 0.024691358024691357,
+      "promos": 1,
+      "promo_share": 0.012345679012345678,
       "contests": 78,
-      "wins": 20,
+      "wins": 21,
       "ties": 12,
-      "win_share": 0.3333333333333333,
+      "win_share": 0.34615384615384615,
       "price_index": 100.0
     },
     {
@@ -134,13 +134,13 @@
       "name": "Market Place",
       "rows": 1610,
       "products": 1610,
-      "promos": 556,
-      "promo_share": 0.3453416149068323,
+      "promos": 571,
+      "promo_share": 0.3546583850931677,
       "contests": 1608,
       "wins": 11,
-      "ties": 431,
-      "win_share": 0.14085820895522388,
-      "price_index": 100.43668122270743
+      "ties": 434,
+      "win_share": 0.1417910447761194,
+      "price_index": 100.3402344608904
     }
   ],
   "store_names": {
@@ -255,17 +255,17 @@
       "b_code": "WATSONS",
       "b": "屈臣氏",
       "common": 324,
-      "a_wins": 43,
+      "a_wins": 42,
       "b_wins": 28,
-      "ties": 253,
+      "ties": 254,
       "median_diff_pct": 0.0,
       "categories": [
         {
           "cat": "個人護理",
           "n": 216,
-          "a_wins": 32,
+          "a_wins": 31,
           "b_wins": 21,
-          "ties": 163,
+          "ties": 164,
           "median_diff_pct": 0.0
         },
         {
@@ -304,10 +304,10 @@
       "promos": 0,
       "promo_share": 0.0,
       "contests": 150,
-      "wins": 119,
+      "wins": 118,
       "ties": 5,
-      "win_share": 0.81,
-      "price_index": 79.3997485857951
+      "win_share": 0.8033333333333333,
+      "price_index": 79.86486486486486
     },
     {
       "code": "PARKNSHOP",
@@ -340,8 +340,8 @@
       "name": "AEON",
       "rows": 101,
       "products": 101,
-      "promos": 12,
-      "promo_share": 0.1188118811881188,
+      "promos": 10,
+      "promo_share": 0.09900990099009901,
       "contests": 89,
       "wins": 18,
       "ties": 28,
@@ -392,12 +392,12 @@
       "name": "莎莎",
       "rows": 79,
       "products": 79,
-      "promos": 2,
-      "promo_share": 0.02531645569620253,
+      "promos": 1,
+      "promo_share": 0.012658227848101266,
       "contests": 76,
-      "wins": 19,
+      "wins": 20,
       "ties": 12,
-      "win_share": 0.32894736842105265,
+      "win_share": 0.34210526315789475,
       "price_index": 100.0
     },
     {
@@ -1186,20 +1186,20 @@
       }
     },
     {
-      "id": "P000001345",
-      "brand": "水動樂",
-      "name": "電解質補充飲品 - 樽裝 500毫升",
-      "category_slug": "drinks",
-      "category_title": "飲品",
+      "id": "P000003479",
+      "brand": "Nonio",
+      "name": "無口氣牙膏 - 清涼薄荷味 130克",
+      "category_slug": "toothpaste",
+      "category_title": "牙膏",
       "stores_count": 7,
       "top3": [
         {
           "rank": 1,
-          "store_code": "DCHFOOD",
-          "store": "大昌食品",
-          "price": 8.0,
-          "unit_price": 1.6,
-          "unit_label": "每100毫升",
+          "store_code": "SASA",
+          "store": "莎莎",
+          "price": 22.9,
+          "unit_price": 17.62,
+          "unit_label": "每100克",
           "unit_pending": false,
           "diff_pct_vs_cheapest": 0.0,
           "is_cheapest": true,
@@ -1211,56 +1211,47 @@
           "rank": 2,
           "store_code": "PARKNSHOP",
           "store": "百佳",
-          "price": 9.5,
-          "unit_price": 1.9,
-          "unit_label": "每100毫升",
+          "price": 24.9,
+          "unit_price": 19.15,
+          "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 18.8,
+          "diff_pct_vs_cheapest": 8.7,
           "is_cheapest": false,
-          "promo": "買3件慳$7.50",
-          "effective_price": 7.0,
+          "promo": "買2件慳$4.90",
+          "effective_price": 22.45,
           "effective_pending": false
         },
         {
-          "rank": 3,
+          "rank": 2,
           "store_code": "AEON",
           "store": "AEON",
-          "price": 9.9,
-          "unit_price": 1.98,
-          "unit_label": "每100毫升",
+          "price": 24.9,
+          "unit_price": 19.15,
+          "unit_label": "每100克",
           "unit_pending": false,
-          "diff_pct_vs_cheapest": 23.8,
+          "diff_pct_vs_cheapest": 8.7,
           "is_cheapest": false,
-          "promo": "買2件$16.00",
-          "effective_price": 8.0,
+          "promo": null,
+          "effective_price": null,
           "effective_pending": false
         }
       ],
-      "tied_cutoff_stores": [],
+      "tied_cutoff_stores": [
+        "屈臣氏"
+      ],
       "all_store_prices": {
-        "DCHFOOD": 8.0,
-        "PARKNSHOP": 9.5,
-        "AEON": 9.9,
-        "WELLCOME": 10.0,
-        "JASONS": 10.5,
-        "WATSONS": 10.5,
-        "CITYSUPER": 11.0
+        "SASA": 22.9,
+        "PARKNSHOP": 24.9,
+        "AEON": 24.9,
+        "WATSONS": 24.9,
+        "MANNINGS": 32.9,
+        "WELLCOME": 33.0,
+        "JASONS": 34.0
       }
     }
   ],
   "discount88_events": {
     "today": [
-      {
-        "shop": "PARKNSHOP",
-        "shop_name": "百佳",
-        "start_date": "2027-01-01",
-        "end_date": "2027-01-01",
-        "threshold_hkd": 150,
-        "channel": "store",
-        "terms": "門市單一消費滿$150全單88折",
-        "source_url": "https://www.etnet.com.hk/www/tc/lifestyle/422100/%E7%99%BE%E4%BD%B388%E6%8A%98%EF%BD%9C1%E6%9C%881%E6%97%A5%E8%B2%B7%E6%BB%BF%24150%E5%8D%B3%E4%BA%AB88%E6%8A%98%EF%BC%8C%E4%BB%A5Alipay+HK%E4%BB%98%E6%AC%BE%E5%86%8D%E4%BA%AB%E6%8A%98%E4%B8%8A%E6%8A%98%EF%BC%8C%E9%9B%99%E9%87%8D%E5%84%AA%E6%83%A0%E4%BD%8E%E8%87%B38%E6%8A%98%EF%BC%8C",
-        "verified_date": "2027-01-01"
-      },
       {
         "shop": "WELLCOME",
         "shop_name": "惠康",
@@ -1274,11 +1265,23 @@
       }
     ],
     "upcoming": [],
-    "recent_past": []
+    "recent_past": [
+      {
+        "shop": "PARKNSHOP",
+        "shop_name": "百佳",
+        "start_date": "2027-01-01",
+        "end_date": "2027-01-01",
+        "threshold_hkd": 150,
+        "channel": "store",
+        "terms": "門市單一消費滿$150全單88折",
+        "source_url": "https://www.etnet.com.hk/www/tc/lifestyle/422100/%E7%99%BE%E4%BD%B388%E6%8A%98%EF%BD%9C1%E6%9C%881%E6%97%A5%E8%B2%B7%E6%BB%BF%24150%E5%8D%B3%E4%BA%AB88%E6%8A%98%EF%BC%8C%E4%BB%A5Alipay+HK%E4%BB%98%E6%AC%BE%E5%86%8D%E4%BA%AB%E6%8A%98%E4%B8%8A%E6%8A%98%EF%BC%8C%E9%9B%99%E9%87%8D%E5%84%AA%E6%83%A0%E4%BD%8E%E8%87%B38%E6%8A%98%EF%BC%8C",
+        "verified_date": "2027-01-01"
+      }
+    ]
   },
   "indexes": {
     "history_start": "2026-12-16",
-    "history_days": 17,
+    "history_days": 18,
     "discount88": {
       "needed_days": 28,
       "ready": false,
